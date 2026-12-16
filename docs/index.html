@@ -98,13 +98,14 @@
             <option value="asc">Croissant</option>
           </select>
         </label>
+        <button type="button" id="reinitialiser" class="reinitialiser">Réinitialiser les filtres</button>
       </div>
 
       <div class="table-wrap">
         <table>
           <caption class="visually-hidden">Chaînes québécoises, avec catégorie et audience</caption>
           <thead>
-            <tr>
+            <tr class="entetes">
               <th scope="col" aria-sort="none"><button type="button" data-tri="nom">Chaîne</button></th>
               <th scope="col" aria-sort="none"><button type="button" data-tri="categorie">Catégorie</button></th>
               <th scope="col" class="num" aria-sort="none"><button type="button" data-tri="spectateurs">Spectateurs</button></th>
@@ -112,6 +113,52 @@
               <th scope="col" class="num" aria-sort="none"><button type="button" data-tri="sommet_30j">Sommet<span class="sous-col">30&nbsp;j</span></button></th>
               <th scope="col" class="num" aria-sort="descending"><button type="button" data-tri="sommet">Sommet<span class="sous-col">carrière</span></button></th>
               <th scope="col" class="num" aria-sort="none"><button type="button" data-tri="abonnes">Abonnés</button></th>
+            </tr>
+            <tr class="filtres">
+              <th>
+                <input id="filtre-nom" data-filtre="nom" type="search" placeholder="Nom" autocomplete="off" aria-label="Filtrer par nom">
+              </th>
+              <th>
+                <input id="filtre-categorie" data-filtre="categorie" type="search" list="liste-categories" placeholder="Catégorie" autocomplete="off" aria-label="Filtrer par catégorie">
+                <datalist id="liste-categories"></datalist>
+              </th>
+              <th class="num">
+                <div class="pile">
+                  <select id="filtre-etat" data-filtre="etat" aria-label="Filtrer par état du direct">
+                    <option value="">Tous</option>
+                    <option value="direct">En direct</option>
+                    <option value="hors">Hors ligne</option>
+                  </select>
+                  <span class="bornes">
+                    <input data-filtre="spectateursMin" type="number" min="0" inputmode="numeric" placeholder="Min" aria-label="Spectateurs minimum">
+                    <input data-filtre="spectateursMax" type="number" min="0" inputmode="numeric" placeholder="Max" aria-label="Spectateurs maximum">
+                  </span>
+                </div>
+              </th>
+              <th class="num">
+                <span class="bornes">
+                  <input data-filtre="moyenneMin" type="number" min="0" inputmode="decimal" placeholder="Min" aria-label="Moyenne minimum">
+                  <input data-filtre="moyenneMax" type="number" min="0" inputmode="decimal" placeholder="Max" aria-label="Moyenne maximum">
+                </span>
+              </th>
+              <th class="num">
+                <span class="bornes">
+                  <input data-filtre="sommet30Min" type="number" min="0" inputmode="numeric" placeholder="Min" aria-label="Sommet 30 jours minimum">
+                  <input data-filtre="sommet30Max" type="number" min="0" inputmode="numeric" placeholder="Max" aria-label="Sommet 30 jours maximum">
+                </span>
+              </th>
+              <th class="num">
+                <span class="bornes">
+                  <input data-filtre="sommetMin" type="number" min="0" inputmode="numeric" placeholder="Min" aria-label="Sommet de carrière minimum">
+                  <input data-filtre="sommetMax" type="number" min="0" inputmode="numeric" placeholder="Max" aria-label="Sommet de carrière maximum">
+                </span>
+              </th>
+              <th class="num">
+                <span class="bornes">
+                  <input data-filtre="abonnesMin" type="number" min="0" inputmode="numeric" placeholder="Min" aria-label="Abonnés minimum">
+                  <input data-filtre="abonnesMax" type="number" min="0" inputmode="numeric" placeholder="Max" aria-label="Abonnés maximum">
+                </span>
+              </th>
             </tr>
           </thead>
           <tbody id="corps"></tbody>

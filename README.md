@@ -13,7 +13,7 @@ Le navigateur ne parle qu’au fichier `docs/data/etat.json`. Il n’y a pas de 
 ## Ce que la page montre
 
 - **En direct maintenant** — les chaînes québécoises en ondes, avec le titre, la catégorie, les spectateurs, la durée et la miniature quand ces renseignements existent, et un lien vers `https://twitch.tv/<identifiant>`. Recherche par nom, filtre par catégorie ou jeu, tri par spectateurs en direct, durée, moyenne (30 jours) ou nom, croissant ou décroissant.
-- **Annuaire** — recherche par nom ou identifiant, filtre par catégorie, tri par nom, catégorie, spectateurs en direct, moyenne (30 jours), sommet (30 jours), sommet de carrière et abonnés, en ordre croissant ou décroissant.
+- **Annuaire** — recherche par nom ou identifiant, filtre par catégorie, et sous chaque colonne un filtre (texte, en direct ou hors ligne, minimum et maximum). Les en-têtes trient la colonne. « Réinitialiser les filtres » efface ces filtres. Tri par nom, catégorie, spectateurs en direct, moyenne (30 jours), sommet (30 jours), sommet de carrière et abonnés, en ordre croissant ou décroissant.
 - **Dernière mise à jour** — l’heure du fichier, affichée à l’heure de Toronto (`America/Toronto`).
 
 ## D’où viennent les chiffres

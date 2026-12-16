@@ -20,7 +20,26 @@ const etatUi = {
     tri: 'spectateurs',
     ordre: 'desc',
   },
+  colonnes: colonnesVides(),
 };
+
+function colonnesVides() {
+  return {
+    nom: '',
+    categorie: '',
+    etat: '',
+    spectateursMin: null,
+    spectateursMax: null,
+    moyenneMin: null,
+    moyenneMax: null,
+    sommet30Min: null,
+    sommet30Max: null,
+    sommetMin: null,
+    sommetMax: null,
+    abonnesMin: null,
+    abonnesMax: null,
+  };
+}
 
 const $ = (id) => document.getElementById(id);
 
@@ -69,6 +88,8 @@ function lienTwitch(login) {
 function calerEntete() {
   const entete = document.querySelector('.entete');
   if (entete) document.documentElement.style.setProperty('--entete', `${entete.offsetHeight}px`);
+  const ligne = document.querySelector('thead tr.entetes');
+  if (ligne) document.documentElement.style.setProperty('--ligne-entete', `${ligne.offsetHeight}px`);
 }
 
 function comparerNombre(a, b, ordre) {
@@ -104,6 +125,38 @@ function passeCategorie(chaine) {
   return chaine.categorie === etatUi.categorie;
 }
 
+function lireBorne(valeur) {
+  const propre = String(valeur ?? '').trim().replace(',', '.');
+  if (!propre) return null;
+  const nombreLu = Number(propre);
+  return Number.isFinite(nombreLu) ? nombreLu : null;
+}
+
+function passeBorne(valeur, min, max) {
+  if (min == null && max == null) return true;
+  if (valeur == null || Number.isNaN(valeur)) return false;
+  if (min != null && valeur < min) return false;
+  if (max != null && valeur > max) return false;
+  return true;
+}
+
+function passeColonnes(chaine) {
+  const c = etatUi.colonnes;
+  if (c.nom) {
+    const q = norm(c.nom);
+    if (!norm(chaine.nom).includes(q) && !norm(chaine.login).includes(q)) return false;
+  }
+  if (c.categorie && !norm(chaine.categorie).includes(norm(c.categorie))) return false;
+  if (c.etat === 'direct' && !chaine.en_direct) return false;
+  if (c.etat === 'hors' && chaine.en_direct) return false;
+  if (!passeBorne(chaine.spectateurs, c.spectateursMin, c.spectateursMax)) return false;
+  if (!passeBorne(chaine.moyenne, c.moyenneMin, c.moyenneMax)) return false;
+  if (!passeBorne(chaine.sommet_30j, c.sommet30Min, c.sommet30Max)) return false;
+  if (!passeBorne(chaine.sommet, c.sommetMin, c.sommetMax)) return false;
+  if (!passeBorne(chaine.abonnes, c.abonnesMin, c.abonnesMax)) return false;
+  return true;
+}
+
 function remplirSelect(select, valeurs, courante) {
   const uniques = [...new Set(valeurs.filter(Boolean))];
   uniques.sort((a, b) => a.localeCompare(b, 'fr-CA', { sensitivity: 'base' }));
@@ -114,11 +167,16 @@ function remplirSelect(select, valeurs, courante) {
 }
 
 function remplirCategories(chaines) {
-  etatUi.categorie = remplirSelect(
-    $('categorie'),
-    chaines.map((c) => c.categorie),
-    etatUi.categorie,
-  );
+  const categories = chaines.map((c) => c.categorie);
+  etatUi.categorie = remplirSelect($('categorie'), categories, etatUi.categorie);
+  const liste = $('liste-categories');
+  const uniques = [...new Set(categories.filter(Boolean))];
+  uniques.sort((a, b) => a.localeCompare(b, 'fr-CA', { sensitivity: 'base' }));
+  liste.replaceChildren(...uniques.map((valeur) => {
+    const option = document.createElement('option');
+    option.value = valeur;
+    return option;
+  }));
   const enDirect = chaines.filter((c) => c.en_direct);
   etatUi.direct.categorie = remplirSelect(
     $('categorie-direct'),
@@ -202,31 +260,38 @@ function rendreDirect(chaines) {
     const titre = chaine.titre ? `<p class="titre-flux">${esc(chaine.titre)}</p>` : '';
     const jeu = chaine.jeu ? `<p class="jeu">${esc(chaine.jeu)}</p>` : '';
     const meta = bits.length ? `<p class="meta">${bits.join(' · ')}</p>` : '';
-    const image = `<img alt="" src="${esc(chaine.miniature || chaine.avatar || '')}" data-avatar="${esc(chaine.avatar || '')}" data-initiales="${esc(initiales(chaine.nom))}">`;
+    const lettres = esc(initiales(chaine.nom));
+    const image = chaine.miniature
+      ? `<img alt="" src="${esc(chaine.miniature)}" data-avatar="${esc(chaine.avatar || '')}" data-initiales="${lettres}">`
+      : '';
+    const avatar = chaine.avatar
+      ? `<img class="avatar-direct" alt="" src="${esc(chaine.avatar)}" data-initiales="${lettres}">`
+      : `<span class="avatar-direct avatar-direct-secours" aria-hidden="true">${lettres}</span>`;
     return `<a class="carte" href="${esc(lienTwitch(chaine.login))}">
       <div class="visuel">
-        <span class="initiales">${esc(initiales(chaine.nom))}</span>
-        ${chaine.miniature || chaine.avatar ? image : ''}
+        <span class="initiales">${lettres}</span>
+        ${image}
         <span class="pastille">En direct</span>
       </div>
       <div class="carte-corps">
-        <h3>${esc(chaine.nom)}</h3>
-        ${titre}${jeu}${meta}
+        ${avatar}
+        <div class="carte-texte">
+          <h3>${esc(chaine.nom)}</h3>
+          ${titre}${jeu}${meta}
+        </div>
       </div>
     </a>`;
   }).join('');
 }
 
 function rendreAnnuaire(chaines) {
-  const liste = chaines.filter((c) => passeRecherche(c) && passeCategorie(c)).sort(comparer);
+  const liste = chaines.filter((c) => passeRecherche(c) && passeCategorie(c) && passeColonnes(c)).sort(comparer);
   $('compte-annuaire').textContent = liste.length === 1
     ? '1 chaîne'
     : `${nf.format(liste.length)} chaînes`;
 
   const vide = $('vide-annuaire');
-  const wrap = document.querySelector('.table-wrap');
   vide.hidden = liste.length !== 0;
-  wrap.hidden = liste.length === 0;
 
   $('corps').innerHTML = liste.map((chaine) => {
     const lettres = esc(initiales(chaine.nom));
@@ -249,7 +314,7 @@ function rendreAnnuaire(chaines) {
     </tr>`;
   }).join('');
 
-  document.querySelectorAll('thead th').forEach((th) => {
+  document.querySelectorAll('thead tr.entetes th').forEach((th) => {
     const bouton = th.querySelector('button');
     const clef = bouton?.dataset.tri;
     if (!clef) return;
@@ -284,6 +349,28 @@ function rendre() {
   rendreAnnuaire(chaines);
   rendreSources(donnees);
   calerEntete();
+}
+
+function mettreAJourFiltres(evenement) {
+  const champ = evenement.target;
+  if (!champ.dataset || !champ.dataset.filtre) return;
+  const clef = champ.dataset.filtre;
+  if (clef === 'nom' || clef === 'categorie' || clef === 'etat') {
+    etatUi.colonnes[clef] = champ.value.trim();
+  } else {
+    etatUi.colonnes[clef] = lireBorne(champ.value);
+  }
+  rendreAnnuaire(etatUi.donnees.chaines);
+}
+
+function reinitialiserFiltres() {
+  etatUi.q = '';
+  etatUi.categorie = '';
+  etatUi.colonnes = colonnesVides();
+  $('recherche').value = '';
+  $('categorie').value = '';
+  document.querySelectorAll('[data-filtre]').forEach((champ) => { champ.value = ''; });
+  rendreAnnuaire(etatUi.donnees.chaines);
 }
 
 function ordreParDefaut(tri) {
@@ -346,9 +433,21 @@ function brancher() {
     rendreAnnuaire(etatUi.donnees.chaines);
   });
 
+  document.querySelector('thead').addEventListener('input', mettreAJourFiltres);
+  document.querySelector('thead').addEventListener('change', mettreAJourFiltres);
+  $('reinitialiser').addEventListener('click', reinitialiserFiltres);
+
   document.getElementById('direct').addEventListener('error', (evenement) => {
     const image = evenement.target;
     if (image.tagName !== 'IMG') return;
+    if (image.classList.contains('avatar-direct')) {
+      const secours = document.createElement('span');
+      secours.className = 'avatar-direct avatar-direct-secours';
+      secours.setAttribute('aria-hidden', 'true');
+      secours.textContent = image.dataset.initiales || '?';
+      image.replaceWith(secours);
+      return;
+    }
     const secours = image.dataset.avatar;
     if (secours && image.src !== secours) {
       image.src = secours;
