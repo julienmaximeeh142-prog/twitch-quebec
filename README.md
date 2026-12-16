@@ -6,6 +6,8 @@ Le site est statique, servi par GitHub Pages :
 
 **https://julienmaximeeh142-prog.github.io/twitch-quebec/**
 
+Si cette adresse ne répond pas encore, activer Pages une fois : **Settings → Pages → Deploy from a branch → `main` → `/docs` → Save**. Le dossier `docs/` est déjà celui du site.
+
 Le navigateur ne parle qu’au fichier `docs/data/etat.json`. Il n’y a pas de clé dans la page, ni d’appel du navigateur vers Twitch ou StreamQC.
 
 ## Ce que la page montre
@@ -18,7 +20,7 @@ Le navigateur ne parle qu’au fichier `docs/data/etat.json`. Il n’y a pas de 
 
 | Renseignement | Source |
 | --- | --- |
-| Liste des chaînes, catégorie habituelle, moyenne et sommets | [StreamQC](https://streamqc.ca/streamers), une requête par exécution. L’annuaire (environ 2 400 chaînes vérifiées à la main) est dans la page. |
+| Liste des chaînes, catégorie habituelle, moyenne et sommets | [StreamQC](https://streamqc.ca/streamers), une seule ouverture de la page par exécution. L’annuaire (environ 2 400 chaînes vérifiées à la main) est dans cette page. Si Cloudflare refuse la requête directe (c’est le cas depuis les machines GitHub), le workflow charge la page une fois dans Chrome, déjà installé sur le runner. |
 | Titre, spectateurs, heure de début, miniature officielle | API Twitch Helix, seulement si les secrets du dépôt sont définis. |
 | Abonnés | Relevé TwitchTracker du 16 décembre 2026, pour les 150 chaînes de `data/graine.json`. Les autres ne sont pas estimées. Un jeton d’application Twitch ne donne pas le nombre d’abonnés. |
 
