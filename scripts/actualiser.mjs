@@ -2,15 +2,17 @@
 /**
  * Relève les chaînes québécoises et écrit docs/data/etat.json.
  *
- * Une seule requête vers StreamQC par exécution. Si TWITCH_CLIENT_ID et
- * TWITCH_CLIENT_SECRET sont définis, l'état « en direct » vient de l'API
- * Helix (titre, spectateurs, durée, miniature). Sinon, il vient de StreamQC.
+ * Une requête directe vers StreamQC, puis au plus deux ouvertures de la page
+ * dans Chrome si Cloudflare refuse. L'annuaire n'est remplacé que lorsque
+ * StreamQC répond. Sinon, la liste déjà publiée est conservée. Si les deux
+ * secrets Twitch sont définis, l'état « en direct » vient de l'API Helix.
  *
  * Aucun secret n'est écrit dans le JSON.
  */
 
 import { spawn } from 'node:child_process';
 import { mkdtemp, mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
+import { createServer } from 'node:net';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -199,6 +201,27 @@ function chaineDepuisBrut(brut, abonnes) {
   };
 }
 
+function attendre(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function portLibre() {
+  return new Promise((resolve, reject) => {
+    const serveur = createServer();
+    serveur.once('error', reject);
+    serveur.listen(0, '127.0.0.1', () => {
+      const adresse = serveur.address();
+      const port = typeof adresse === 'object' && adresse ? adresse.port : 0;
+      serveur.close(() => resolve(port));
+    });
+  });
+}
+
+function extraitJournal(texte) {
+  const propre = String(texte || '').replace(/\s+/g, ' ').trim();
+  return propre ? propre.slice(-400) : '';
+}
+
 async function commandeExiste(commande) {
   return new Promise((resolve) => {
     const enfant = spawn('sh', ['-c', `command -v ${commande}`], { stdio: 'ignore' });
@@ -207,92 +230,166 @@ async function commandeExiste(commande) {
   });
 }
 
-async function htmlViaChrome() {
-  let binaire = null;
-  for (const candidat of [process.env.CHROME_PATH, 'google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser']) {
-    if (!candidat) continue;
-    if (candidat.includes('/') || await commandeExiste(candidat)) {
-      binaire = candidat;
-      break;
-    }
-  }
-  if (!binaire) throw new Error('Aucun navigateur disponible pour passer le pare-feu de StreamQC.');
+function htmlDepuisOnglet(urlWs) {
+  return new Promise((resolve, reject) => {
+    const ws = new WebSocket(urlWs);
+    let identifiant = 0;
+    let fini = false;
+    const attente = new Map();
+    const envoyer = (method, params = {}) => {
+      const id = identifiant + 1;
+      identifiant = id;
+      return new Promise((res, rej) => {
+        attente.set(id, { res, rej });
+        ws.send(JSON.stringify({ id, method, params }));
+      });
+    };
+    const finir = (erreur, html) => {
+      if (fini) return;
+      fini = true;
+      clearTimeout(timer);
+      try { ws.close(); } catch { /* déjà fermé */ }
+      if (erreur) reject(erreur);
+      else resolve(html);
+    };
+    const timer = setTimeout(() => {
+      finir(new Error('Chrome n’a pas obtenu l’annuaire StreamQC à temps.'));
+    }, 35_000);
 
+    ws.addEventListener('error', () => finir(new Error('Connexion à Chrome impossible.')));
+    ws.addEventListener('message', (ev) => {
+      let msg;
+      try { msg = JSON.parse(ev.data); } catch { return; }
+      if (!msg.id || !attente.has(msg.id)) return;
+      const { res, rej } = attente.get(msg.id);
+      attente.delete(msg.id);
+      if (msg.error) rej(new Error(msg.error.message || 'erreur Chrome'));
+      else res(msg.result);
+    });
+    ws.addEventListener('open', () => {
+      (async () => {
+        await envoyer('Page.enable');
+        await envoyer('Network.setUserAgentOverride', { userAgent: AGENT });
+        await envoyer('Page.navigate', { url: PAGE_STREAMQC });
+        const debut = Date.now();
+        let html = '';
+        while (Date.now() - debut < 30_000) {
+          await attendre(500);
+          const evalHtml = await envoyer('Runtime.evaluate', {
+            expression: 'document.documentElement ? document.documentElement.outerHTML : ""',
+            returnByValue: true,
+          });
+          html = evalHtml.result?.value || '';
+          const entete = html.slice(0, 8000);
+          if (html.length > 200_000 && !/just a moment|performing security verification|challenge-platform/i.test(entete)) {
+            finir(null, html);
+            return;
+          }
+        }
+        finir(new Error(`Chrome n’a pas obtenu l’annuaire StreamQC (${html.length} octets).`));
+      })().catch((erreur) => finir(erreur));
+    });
+  });
+}
+
+async function sessionChrome(binaire) {
   const profil = await mkdtemp(join(tmpdir(), 'streamqc-'));
-  const port = 9333;
+  const port = await portLibre();
+  let journal = '';
+  let codeSortie = null;
   const chrome = spawn(binaire, [
     '--headless=new',
     '--disable-gpu',
     '--no-sandbox',
     '--disable-dev-shm-usage',
+    '--disable-extensions',
+    '--no-first-run',
+    '--no-default-browser-check',
+    '--disable-background-networking',
+    '--disable-sync',
+    '--mute-audio',
+    '--remote-debugging-address=127.0.0.1',
     `--remote-debugging-port=${port}`,
+    '--remote-allow-origins=*',
     `--user-data-dir=${profil}`,
     'about:blank',
-  ], { stdio: 'ignore' });
+  ], { stdio: ['ignore', 'ignore', 'pipe'] });
+
+  chrome.stderr?.on('data', (buf) => {
+    journal += buf.toString();
+    if (journal.length > 8000) journal = journal.slice(-8000);
+  });
+  chrome.on('exit', (code) => { codeSortie = code ?? 0; });
+
+  const fermer = async () => {
+    if (codeSortie === null) chrome.kill('SIGKILL');
+    await rm(profil, { recursive: true, force: true }).catch(() => {});
+  };
 
   try {
-    let version = null;
-    for (let essai = 0; essai < 40; essai += 1) {
-      await new Promise((r) => setTimeout(r, 150));
-      try {
-        version = await (await fetch(`http://127.0.0.1:${port}/json/version`)).json();
-        break;
-      } catch { /* Chrome démarre encore */ }
-    }
-    if (!version?.webSocketDebuggerUrl) throw new Error('Chrome n’a pas ouvert le port de débogage.');
-
-    const cree = await fetch(`http://127.0.0.1:${port}/json/new?about:blank`, { method: 'PUT' });
-    const cible = await cree.json();
-    const ws = new WebSocket(cible.webSocketDebuggerUrl);
-    let identifiant = 0;
-    const attente = new Map();
-    const envoyer = (method, params = {}) => {
-      const id = identifiant + 1;
-      identifiant = id;
-      return new Promise((resolve, reject) => {
-        attente.set(id, { resolve, reject });
-        ws.send(JSON.stringify({ id, method, params }));
-      });
-    };
-    ws.addEventListener('message', (ev) => {
-      const msg = JSON.parse(ev.data);
-      if (!msg.id || !attente.has(msg.id)) return;
-      const { resolve, reject } = attente.get(msg.id);
-      attente.delete(msg.id);
-      if (msg.error) reject(new Error(msg.error.message || 'erreur Chrome'));
-      else resolve(msg.result);
-    });
-    await new Promise((resolve, reject) => {
-      ws.addEventListener('open', resolve);
-      ws.addEventListener('error', () => reject(new Error('Connexion à Chrome impossible.')));
-    });
-
-    await envoyer('Page.enable');
-    await envoyer('Network.setUserAgentOverride', { userAgent: AGENT });
-    await envoyer('Page.navigate', { url: PAGE_STREAMQC });
-
-    let html = '';
     const debut = Date.now();
-    while (Date.now() - debut < 25_000) {
-      await new Promise((r) => setTimeout(r, 500));
-      const evalHtml = await envoyer('Runtime.evaluate', {
-        expression: 'document.documentElement ? document.documentElement.outerHTML : ""',
-        returnByValue: true,
-      });
-      html = evalHtml.result?.value || '';
-      if (html.length > 200_000 && !/just a moment|performing security verification|challenge-platform/i.test(html.slice(0, 5000))) {
-        break;
+    let pret = false;
+    while (Date.now() - debut < 20_000) {
+      if (codeSortie !== null) {
+        throw new Error(`Chrome s’est arrêté (code ${codeSortie}). ${extraitJournal(journal)}`.trim());
       }
+      try {
+        const version = await (await fetch(`http://127.0.0.1:${port}/json/version`)).json();
+        if (version?.webSocketDebuggerUrl) {
+          pret = true;
+          break;
+        }
+      } catch { /* le port n'écoute pas encore */ }
+      await attendre(250);
     }
-    ws.close();
-    if (html.length < 200_000) {
-      throw new Error(`Chrome n’a pas obtenu l’annuaire StreamQC (${html.length} octets).`);
+    if (!pret) {
+      throw new Error(`Chrome n’a pas ouvert le port de débogage. ${extraitJournal(journal)}`.trim());
     }
-    return html;
+
+    let cible = null;
+    for (const methode of ['PUT', 'GET']) {
+      const reponse = await fetch(`http://127.0.0.1:${port}/json/new?about:blank`, { method: methode });
+      const corps = await reponse.text();
+      try {
+        const json = JSON.parse(corps);
+        if (json.webSocketDebuggerUrl) {
+          cible = json;
+          break;
+        }
+      } catch { /* l'autre verbe HTTP */ }
+    }
+    if (!cible) throw new Error('Chrome n’a pas créé d’onglet.');
+    return await htmlDepuisOnglet(cible.webSocketDebuggerUrl);
   } finally {
-    chrome.kill('SIGKILL');
-    await rm(profil, { recursive: true, force: true }).catch(() => {});
+    await fermer();
   }
+}
+
+async function htmlViaChrome() {
+  const candidats = process.env.CHROME_PATH
+    ? [process.env.CHROME_PATH]
+    : ['google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser'];
+  const binaires = [];
+  for (const candidat of candidats) {
+    if (candidat.includes('/') || await commandeExiste(candidat)) binaires.push(candidat);
+  }
+  if (binaires.length === 0) {
+    throw new Error('Aucun navigateur disponible pour passer le pare-feu de StreamQC.');
+  }
+
+  let derniere = null;
+  for (let essai = 0; essai < 2; essai += 1) {
+    const binaire = binaires[Math.min(essai, binaires.length - 1)];
+    try {
+      if (essai > 0) console.error(`Nouvel essai Chrome (${essai + 1}/2) avec ${binaire}.`);
+      return await sessionChrome(binaire);
+    } catch (erreur) {
+      derniere = erreur;
+      console.error(`Chrome, essai ${essai + 1}/2 : ${erreur.message}`);
+      await attendre(1000);
+    }
+  }
+  throw derniere;
 }
 
 async function obtenirStreamQC(cheminHtml) {
@@ -318,7 +415,7 @@ async function obtenirStreamQC(cheminHtml) {
     return analyserStreamQC(html);
   } catch (erreur) {
     erreurDirecte = erreur;
-    console.error(`Requête directe refusée (${erreur.message}). Ouverture unique de la page dans Chrome.`);
+    console.error(`Requête directe refusée (${erreur.message}). Ouverture de la page dans Chrome.`);
   }
   try {
     return analyserStreamQC(await htmlViaChrome());
@@ -462,11 +559,11 @@ async function main() {
     sourceAnnuaire = 'streamqc';
   } else {
     const precedent = await lirePrecedent(opts.sortie);
-    if (precedent && helixDemande) {
+    if (precedent) {
       chaines = precedent;
       sourceAnnuaire = 'precedent';
-      console.error('Annuaire précédent conservé; seul le direct sera rafraîchi via Twitch.');
-    } else if (!precedent && helixDemande) {
+      console.error('Annuaire précédent conservé. Le direct sera rafraîchi seulement si Twitch répond.');
+    } else if (helixDemande) {
       chaines = graine.streamers.map((s) => chaineDepuisBrut({
         slug: s.login,
         displayName: s.nom,
@@ -482,12 +579,12 @@ async function main() {
       sourceAnnuaire = 'graine';
       console.error('Repli sur la graine de 150 chaînes, faute d’annuaire StreamQC.');
     } else {
-      console.error('Rien à publier : StreamQC est injoignable et l’API Twitch n’est pas configurée. Le fichier existant est laissé tel quel.');
+      console.error('Aucune liste à publier : StreamQC est injoignable et il n’y a pas encore de fichier.');
       process.exit(1);
     }
   }
 
-  let sourceDirect = 'streamqc';
+  let sourceDirect = bruts ? 'streamqc' : null;
   if (helixDemande) {
     try {
       const jeton = await jetonHelix(identifiant, secretClient);
@@ -496,13 +593,20 @@ async function main() {
       sourceDirect = 'helix';
       console.error(`Twitch Helix : ${directs.size} chaînes en direct.`);
     } catch (erreur) {
-      console.error(`Helix inutilisable : ${erreur.message}`);
-      if (sourceAnnuaire !== 'streamqc') {
-        console.error('Ni StreamQC ni Helix n’ont fourni un direct frais. Fichier non modifié.');
+      const message = erreur.message || String(erreur);
+      console.error(`Helix inutilisable : ${message}`);
+      const jetonRefuse = /HTTP 401|HTTP 403|Jeton Twitch refusé/.test(message);
+      if (jetonRefuse || !bruts) {
+        console.error(jetonRefuse
+          ? 'Le jeton Twitch est refusé. Vérifiez que TWITCH_CLIENT_ID et TWITCH_CLIENT_SECRET ne sont pas inversés. Fichier non modifié.'
+          : 'Pas de direct frais. Fichier non modifié.');
         process.exit(1);
       }
       sourceDirect = 'streamqc';
     }
+  } else if (!bruts) {
+    console.log('Rien de neuf : StreamQC est injoignable et les secrets Twitch sont incomplets. Le fichier existant est conservé.');
+    process.exit(0);
   }
 
   chaines.sort((a, b) => a.login.localeCompare(b.login, 'en'));

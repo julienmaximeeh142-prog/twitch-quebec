@@ -12,7 +12,7 @@ Le navigateur ne parle qu’au fichier `docs/data/etat.json`. Il n’y a pas de 
 
 ## Ce que la page montre
 
-- **En direct maintenant** — les chaînes québécoises en ondes, avec le titre, la catégorie, les spectateurs, la durée et la miniature quand ces renseignements existent, et un lien vers `https://twitch.tv/<identifiant>`.
+- **En direct maintenant** — les chaînes québécoises en ondes, avec le titre, la catégorie, les spectateurs, la durée et la miniature quand ces renseignements existent, et un lien vers `https://twitch.tv/<identifiant>`. Recherche par nom, filtre par catégorie ou jeu, tri par spectateurs en direct, durée, moyenne (30 jours) ou nom, croissant ou décroissant.
 - **Annuaire** — recherche par nom ou identifiant, filtre par catégorie, tri par nom, catégorie, spectateurs en direct, moyenne (30 jours), sommet (30 jours), sommet de carrière et abonnés, en ordre croissant ou décroissant.
 - **Dernière mise à jour** — l’heure du fichier, affichée à l’heure de Toronto (`America/Toronto`).
 
@@ -20,7 +20,7 @@ Le navigateur ne parle qu’au fichier `docs/data/etat.json`. Il n’y a pas de 
 
 | Renseignement | Source |
 | --- | --- |
-| Liste des chaînes, catégorie habituelle, moyenne et sommets | [StreamQC](https://streamqc.ca/streamers), une seule ouverture de la page par exécution. L’annuaire (environ 2 400 chaînes vérifiées à la main) est dans cette page. Si Cloudflare refuse la requête directe (c’est le cas depuis les machines GitHub), le workflow charge la page une fois dans Chrome, déjà installé sur le runner. |
+| Liste des chaînes, catégorie habituelle, moyenne et sommets | [StreamQC](https://streamqc.ca/streamers). Une requête directe, puis au plus deux ouvertures de la page dans Chrome si Cloudflare refuse (le cas depuis les machines GitHub). L’annuaire n’est remplacé que si cette lecture réussit. Sinon, la liste déjà publiée reste en place. |
 | Titre, spectateurs, heure de début, miniature officielle | API Twitch Helix, seulement si les secrets du dépôt sont définis. |
 | Abonnés | Relevé TwitchTracker du 16 décembre 2026, pour les 150 chaînes de `data/graine.json`. Les autres ne sont pas estimées. Un jeton d’application Twitch ne donne pas le nombre d’abonnés. |
 
@@ -46,7 +46,9 @@ Si un jour le workflow est déjà marqué « désactivé pour inactivité », un
 gh workflow enable actualiser.yml
 ```
 
-Si StreamQC et Twitch échouent tous les deux, le workflow ne pousse rien (l’ancien JSON reste en ligne) et le compteur d’inactivité ne bouge pas.
+Si StreamQC ne répond pas et que les deux secrets Twitch sont en place, le direct est quand même mis à jour via Helix à partir de la liste déjà publiée. Si un secret manque et que StreamQC ne répond pas, le fichier existant est laissé tel quel et le workflow reste vert : il n’y a rien de neuf à publier. Le workflow échoue si Helix refuse le jeton, ou si aucune liste n’existe encore et qu’aucune source ne répond. Dans ce dernier cas, l’ancien JSON reste en ligne et le compteur d’inactivité ne bouge pas.
+
+L’horaire est dans le workflow sur `main`, et le workflow est actif. GitHub peut sauter ou retarder les premières exécutions planifiées d’un dépôt neuf; un lancement manuel fait exactement le même travail.
 
 ## Brancher l’API Twitch
 

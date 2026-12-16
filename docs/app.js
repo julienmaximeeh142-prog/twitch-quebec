@@ -14,6 +14,12 @@ const etatUi = {
   categorie: '',
   tri: 'sommet',
   ordre: 'desc',
+  direct: {
+    q: '',
+    categorie: '',
+    tri: 'spectateurs',
+    ordre: 'desc',
+  },
 };
 
 const $ = (id) => document.getElementById(id);
@@ -98,15 +104,62 @@ function passeCategorie(chaine) {
   return chaine.categorie === etatUi.categorie;
 }
 
-function remplirCategories(chaines) {
-  const select = $('categorie');
-  const valeurs = [...new Set(chaines.map((c) => c.categorie).filter(Boolean))];
-  valeurs.sort((a, b) => a.localeCompare(b, 'fr-CA', { sensitivity: 'base' }));
-  const courant = etatUi.categorie;
+function remplirSelect(select, valeurs, courante) {
+  const uniques = [...new Set(valeurs.filter(Boolean))];
+  uniques.sort((a, b) => a.localeCompare(b, 'fr-CA', { sensitivity: 'base' }));
   select.replaceChildren(new Option('Toutes les catégories', ''));
-  for (const valeur of valeurs) select.add(new Option(valeur, valeur));
-  select.value = valeurs.includes(courant) ? courant : '';
-  etatUi.categorie = select.value;
+  for (const valeur of uniques) select.add(new Option(valeur, valeur));
+  select.value = uniques.includes(courante) ? courante : '';
+  return select.value;
+}
+
+function remplirCategories(chaines) {
+  etatUi.categorie = remplirSelect(
+    $('categorie'),
+    chaines.map((c) => c.categorie),
+    etatUi.categorie,
+  );
+  const enDirect = chaines.filter((c) => c.en_direct);
+  etatUi.direct.categorie = remplirSelect(
+    $('categorie-direct'),
+    enDirect.flatMap((c) => [c.jeu, c.categorie]),
+    etatUi.direct.categorie,
+  );
+}
+
+function dureeMs(chaine) {
+  if (!chaine.debut) return null;
+  const debut = new Date(chaine.debut).getTime();
+  if (Number.isNaN(debut)) return null;
+  return Math.max(0, Date.now() - debut);
+}
+
+function comparerDirect(a, b) {
+  const { tri, ordre } = etatUi.direct;
+  let resultat;
+  if (tri === 'nom') {
+    resultat = a.nom.localeCompare(b.nom, 'fr-CA', { sensitivity: 'base' });
+    if (ordre === 'desc') resultat = -resultat;
+  } else if (tri === 'duree') {
+    resultat = comparerNombre(dureeMs(a), dureeMs(b), ordre);
+  } else {
+    resultat = comparerNombre(a[tri], b[tri], ordre);
+  }
+  if (resultat === 0) resultat = a.nom.localeCompare(b.nom, 'fr-CA', { sensitivity: 'base' });
+  return resultat;
+}
+
+function passeFiltreDirect(chaine) {
+  if (!chaine.en_direct) return false;
+  if (etatUi.direct.q) {
+    const q = etatUi.direct.q;
+    if (!norm(chaine.nom).includes(q) && !norm(chaine.login).includes(q)) return false;
+  }
+  if (etatUi.direct.categorie) {
+    const voulu = etatUi.direct.categorie;
+    if (chaine.jeu !== voulu && chaine.categorie !== voulu) return false;
+  }
+  return true;
 }
 
 function rendreFraicheur(donnees) {
@@ -120,18 +173,24 @@ function rendreFraicheur(donnees) {
 }
 
 function rendreDirect(chaines) {
-  const enDirect = chaines.filter((c) => c.en_direct);
-  enDirect.sort((a, b) => comparerNombre(a.spectateurs, b.spectateurs, 'desc')
-    || comparerNombre(a.moyenne, b.moyenne, 'desc')
-    || a.nom.localeCompare(b.nom, 'fr-CA', { sensitivity: 'base' }));
+  const total = chaines.filter((c) => c.en_direct);
+  const enDirect = total.filter(passeFiltreDirect).sort(comparerDirect);
+  const filtreActif = Boolean(etatUi.direct.q || etatUi.direct.categorie);
 
-  $('compte-direct').textContent = enDirect.length === 1
-    ? '1 chaîne en direct'
-    : `${nf.format(enDirect.length)} chaînes en direct`;
+  if (!filtreActif) {
+    $('compte-direct').textContent = total.length === 1
+      ? '1 chaîne en direct'
+      : `${nf.format(total.length)} chaînes en direct`;
+  } else {
+    $('compte-direct').textContent = `${nf.format(enDirect.length)} sur ${nf.format(total.length)}`;
+  }
 
   const grille = $('grille');
   if (enDirect.length === 0) {
-    grille.innerHTML = '<p class="vide">Personne n’est en direct pour le moment.</p>';
+    const message = total.length === 0
+      ? 'Personne n’est en direct pour le moment.'
+      : 'Aucune chaîne en direct ne correspond.';
+    grille.innerHTML = `<p class="vide">${message}</p>`;
     return;
   }
 
@@ -232,6 +291,25 @@ function ordreParDefaut(tri) {
 }
 
 function brancher() {
+  $('recherche-direct').addEventListener('input', (evenement) => {
+    etatUi.direct.q = norm(evenement.target.value.trim());
+    rendreDirect(etatUi.donnees.chaines);
+  });
+  $('categorie-direct').addEventListener('change', (evenement) => {
+    etatUi.direct.categorie = evenement.target.value;
+    rendreDirect(etatUi.donnees.chaines);
+  });
+  $('tri-direct').addEventListener('change', (evenement) => {
+    etatUi.direct.tri = evenement.target.value;
+    etatUi.direct.ordre = ordreParDefaut(etatUi.direct.tri);
+    $('ordre-direct').value = etatUi.direct.ordre;
+    rendreDirect(etatUi.donnees.chaines);
+  });
+  $('ordre-direct').addEventListener('change', (evenement) => {
+    etatUi.direct.ordre = evenement.target.value;
+    rendreDirect(etatUi.donnees.chaines);
+  });
+
   $('recherche').addEventListener('input', (evenement) => {
     etatUi.q = norm(evenement.target.value.trim());
     rendreAnnuaire(etatUi.donnees.chaines);

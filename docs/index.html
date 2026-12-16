@@ -31,6 +31,34 @@
         <p id="compte-direct" class="compte">Chargement…</p>
       </div>
       <p id="note" class="note" hidden></p>
+      <div class="outils">
+        <label class="champ champ-large">
+          <span>Rechercher</span>
+          <input id="recherche-direct" type="search" placeholder="Nom ou identifiant" autocomplete="off" enterkeyhint="search">
+        </label>
+        <label class="champ">
+          <span>Catégorie</span>
+          <select id="categorie-direct">
+            <option value="">Toutes les catégories</option>
+          </select>
+        </label>
+        <label class="champ">
+          <span>Trier par</span>
+          <select id="tri-direct">
+            <option value="spectateurs" selected>Spectateurs en direct</option>
+            <option value="duree">Durée</option>
+            <option value="moyenne">Moyenne (30&nbsp;j)</option>
+            <option value="nom">Nom</option>
+          </select>
+        </label>
+        <label class="champ">
+          <span>Ordre</span>
+          <select id="ordre-direct">
+            <option value="desc" selected>Décroissant</option>
+            <option value="asc">Croissant</option>
+          </select>
+        </label>
+      </div>
       <div id="grille" class="grille" aria-live="polite"></div>
     </section>
 
