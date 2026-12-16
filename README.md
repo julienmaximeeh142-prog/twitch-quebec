@@ -30,7 +30,7 @@ Seules des chaînes de l’annuaire québécois sont affichées. Helix ne sert p
 
 ## Mise à jour automatique
 
-Le workflow `.github/workflows/actualiser.yml` tourne **environ toutes les 10 minutes** (minutes 7, 17, 27, 37, 47 et 57, heure UTC) et quand on le lance à la main. Il écrit `docs/data/etat.json` et pousse le fichier sur `main`. GitHub Pages republie le site ensuite; le délai habituel est d’une minute ou deux, et le réseau de Pages peut garder l’ancienne copie quelques minutes. L’heure affichée sur la page est celle du fichier, pas celle de votre visite.
+Le workflow `.github/workflows/actualiser.yml` tourne **environ toutes les 10 minutes** (minutes 7, 17, 27, 37, 47 et 57, heure UTC), quand on le lance à la main (**Actions → Actualiser les données → Run workflow**), et aussi quand `scripts/actualiser.mjs` ou le fichier du workflow change. Le commit de données ne relance pas le workflow. Il écrit `docs/data/etat.json` et pousse le fichier sur `main`. GitHub Pages republie le site ensuite; le délai habituel est d’une minute ou deux, et le réseau de Pages peut garder l’ancienne copie quelques minutes. L’heure affichée sur la page est celle du fichier, pas celle de votre visite.
 
 GitHub peut retarder un horaire quand la plateforme est chargée, surtout au début de l’heure. Le décalage des minutes limite ce risque. Le plus court intervalle permis est 5 minutes.
 
