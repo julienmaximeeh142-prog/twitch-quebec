@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Qui est en direct parmi les streamers québécois. Annuaire mis à jour automatiquement.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f3efe6">
+  <title>Twitch Québec — en direct</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="passer" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="entete-marque">
+      <p class="sur">Scène québécoise</p>
+      <h1>Twitch Québec</h1>
+    </div>
+    <p id="fraicheur" class="fraicheur">Dernière mise à jour&nbsp;: …</p>
+    <nav class="nav" aria-label="Sections">
+      <a href="#direct">En direct</a>
+      <a href="#annuaire">Annuaire</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section id="direct" class="section" aria-labelledby="titre-direct">
+      <div class="section-tete">
+        <h2 id="titre-direct">En direct maintenant</h2>
+        <p id="compte-direct" class="compte">Chargement…</p>
+      </div>
+      <p id="note" class="note" hidden></p>
+      <div id="grille" class="grille" aria-live="polite"></div>
+    </section>
+
+    <section id="annuaire" class="section" aria-labelledby="titre-annuaire">
+      <div class="section-tete">
+        <h2 id="titre-annuaire">Annuaire</h2>
+        <p id="compte-annuaire" class="compte"></p>
+      </div>
+
+      <div class="outils">
+        <label class="champ champ-large">
+          <span>Rechercher</span>
+          <input id="recherche" type="search" placeholder="Nom ou identifiant" autocomplete="off" enterkeyhint="search">
+        </label>
+        <label class="champ">
+          <span>Catégorie</span>
+          <select id="categorie">
+            <option value="">Toutes les catégories</option>
+          </select>
+        </label>
+        <label class="champ">
+          <span>Trier par</span>
+          <select id="tri">
+            <option value="nom">Nom</option>
+            <option value="categorie">Catégorie</option>
+            <option value="spectateurs">Spectateurs en direct</option>
+            <option value="moyenne">Moyenne (30&nbsp;j)</option>
+            <option value="sommet_30j">Sommet (30&nbsp;j)</option>
+            <option value="sommet" selected>Sommet (carrière)</option>
+            <option value="abonnes">Abonnés</option>
+          </select>
+        </label>
+        <label class="champ">
+          <span>Ordre</span>
+          <select id="ordre">
+            <option value="desc" selected>Décroissant</option>
+            <option value="asc">Croissant</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">Chaînes québécoises, avec catégorie et audience</caption>
+          <thead>
+            <tr>
+              <th scope="col" aria-sort="none"><button type="button" data-tri="nom">Chaîne</button></th>
+              <th scope="col" aria-sort="none"><button type="button" data-tri="categorie">Catégorie</button></th>
+              <th scope="col" class="num" aria-sort="none"><button type="button" data-tri="spectateurs">Spectateurs</button></th>
+              <th scope="col" class="num" aria-sort="none"><button type="button" data-tri="moyenne">Moyenne<span class="sous-col">30&nbsp;j</span></button></th>
+              <th scope="col" class="num" aria-sort="none"><button type="button" data-tri="sommet_30j">Sommet<span class="sous-col">30&nbsp;j</span></button></th>
+              <th scope="col" class="num" aria-sort="descending"><button type="button" data-tri="sommet">Sommet<span class="sous-col">carrière</span></button></th>
+              <th scope="col" class="num" aria-sort="none"><button type="button" data-tri="abonnes">Abonnés</button></th>
+            </tr>
+          </thead>
+          <tbody id="corps"></tbody>
+        </table>
+      </div>
+      <p id="vide-annuaire" class="vide" hidden>Aucune chaîne ne correspond.</p>
+      <p id="note-abonnes" class="note note-basse"></p>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p id="sources"></p>
+    <p>Annuaire des chaînes québécoises vérifiées par <a href="https://streamqc.ca/streamers">StreamQC</a>. Ce site ne recueille pas de données.</p>
+    <p><a href="https://github.com/julienmaximeeh142-prog/twitch-quebec">Code source</a></p>
+  </footer>
+
+  <noscript>
+    <p class="note">Ce site a besoin de JavaScript pour afficher les chaînes. Les données sont dans le fichier data/etat.json.</p>
+  </noscript>
+  <script src="app.js" defer></script>
+</body>
+</html>
