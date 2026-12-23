@@ -1,10 +1,10 @@
 {
-  "mise_a_jour": "2026-12-22T23:18:32.226Z",
+  "mise_a_jour": "2026-12-23T03:31:30.960Z",
   "fuseau": "America/Toronto",
-  "source_annuaire": "streamqc",
+  "source_annuaire": "precedent",
   "source_direct": "helix",
   "nb_chaines": 2443,
-  "nb_en_direct": 146,
+  "nb_en_direct": 205,
   "abonnes_note": "Abonnés : relevé TwitchTracker du 16 décembre 2026, seulement pour les chaînes où le chiffre est connu. Les autres ne sont pas estimées.",
   "note": null,
   "chaines": [
@@ -36,7 +36,7 @@
       "en_direct": true,
       "jeu": "Microsoft Flight Simulator 2024",
       "titre": "[Qc/Fr]🔥FS24🔥Air Canada vol 403 Airbus A320 Neo CYQB - CYUL !🔥Support ➔🔥[ !Dons | Subs | Gifs | Follows | !Lurk | Drops activés ]🔥",
-      "spectateurs": 20,
+      "spectateurs": 15,
       "debut": "2026-12-22T16:56:07Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_03gaspart-640x360.jpg"
     },
@@ -97,12 +97,12 @@
       "sommet_30j": 12,
       "sommet": 20,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto V",
+      "titre": "Damien Sansfaçon au Weazel News! Serveur Afterlife Rp Qc",
+      "spectateurs": 4,
+      "debut": "2026-12-23T03:07:50Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_0siris696-640x360.jpg"
     },
     {
       "login": "123456lequebec",
@@ -145,12 +145,12 @@
       "sommet_30j": 63,
       "sommet": 70,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "World of Warcraft",
+      "titre": "[QC/FR/EN] | [DROP ON] LE GRIND. ♾️🔫 PVP ALLIANCE | ❗discord❗subgoal❗clip❗socials | come say hi :D ! 🩸",
+      "spectateurs": 14,
+      "debut": "2026-12-23T01:10:32Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_1hit_bleeding-640x360.jpg"
     },
     {
       "login": "1lastbagttv",
@@ -545,12 +545,12 @@
       "sommet_30j": 25,
       "sommet": 40,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Escape from Tarkov",
+      "titre": "[QC/FR/ENG] !tracker Prends tu du Ozempic ?",
+      "spectateurs": 5,
+      "debut": "2026-12-23T02:13:24Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_acejimbo-640x360.jpg"
     },
     {
       "login": "achillefps",
@@ -914,10 +914,10 @@
       "sommet": 145,
       "abonnes": null,
       "en_direct": true,
-      "jeu": "The Legend of Dragoon",
+      "jeu": "Tennis",
       "titre": "[QC/FR]🎮Découvertes de jeux, Game Madness, jeux à 100% et Art & Craft : Rediffusions en cours, Revoyez les 🎮 !Tiragerediff !dono",
-      "spectateurs": 4,
-      "debut": "2026-12-21T01:16:25Z",
+      "spectateurs": 8,
+      "debut": "2026-12-23T01:16:29Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alexpoulx_gx-640x360.jpg"
     },
     {
@@ -1108,7 +1108,7 @@
       "en_direct": true,
       "jeu": "Just Chatting",
       "titre": "🎅 NOTRE FAMILLE VA REGRETTER DE NOUS AVOIR DEMANDÉ — JOUR 2 | ALY VS RAPH | -35% SUR LES SUBSGIFTS🎁 | !22 !COUPE !RESEAUX !DISCORD !MERCH",
-      "spectateurs": 2,
+      "spectateurs": 29,
       "debut": "2026-12-22T23:14:45Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alyssacestmoii-640x360.jpg"
     },
@@ -1121,12 +1121,12 @@
       "sommet_30j": 75,
       "sommet": 687,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Art",
+      "titre": "Colo Mystère ''Contes de fée'' feutres acrylique & (?!??!?&!!!) - !grimoire !rogue !don !happymail !stickers",
+      "spectateurs": 11,
+      "debut": "2026-12-23T03:18:01Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alyssonna-640x360.jpg"
     },
     {
       "login": "amadgin",
@@ -1153,12 +1153,12 @@
       "sommet_30j": 25,
       "sommet": 25,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Metroid Prime 2: Echoes",
-      "titre": "[FR/EN] Empereur Z-Ing ? | Metroid Prime Trilogy",
-      "spectateurs": 14,
-      "debut": "2026-12-22T23:03:19Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amandinexplorer-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "amariechibi",
@@ -1361,12 +1361,12 @@
       "sommet_30j": 76,
       "sommet": 102,
       "abonnes": 951,
-      "en_direct": true,
-      "jeu": "Games + Demos",
-      "titre": "#FR #QC #NoRetro Roulette Steam!",
-      "spectateurs": 43,
-      "debut": "2026-12-22T18:46:17Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_angryvinnie-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "annamoonz",
@@ -1377,12 +1377,12 @@
       "sommet_30j": 27,
       "sommet": 40,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Hogwarts Legacy",
-      "titre": "[EN] WIZARDING ACADEMY RP | Chapter II | Seraphina Blackthorne trying not to get killed",
-      "spectateurs": 12,
-      "debut": "2026-12-22T18:13:13Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_annamoonz-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "anomyris",
@@ -1393,12 +1393,12 @@
       "sommet_30j": 22,
       "sommet": 22,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Minecraft",
+      "titre": "Anniversaire de Stream et un notre mods pack qui fonctionne ? [FR/Qc]",
+      "spectateurs": 4,
+      "debut": "2026-12-23T02:07:19Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_anomyris-640x360.jpg"
     },
     {
       "login": "anothercubegirl",
@@ -1441,12 +1441,12 @@
       "sommet_30j": 4,
       "sommet": 7,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "NHL 26",
+      "titre": "NHL26",
+      "spectateurs": 1,
+      "debut": "2026-12-23T03:04:56Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_anthocooki_qcs-640x360.jpg"
     },
     {
       "login": "antocii",
@@ -1729,12 +1729,12 @@
       "sommet_30j": 9,
       "sommet": 11,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "World of Warcraft",
-      "titre": "La route de la mort !! | Fin des Stream pour 2026 le 23 Décembre - Retour le 4 Janvier | ARC WOW FOREVER | AriapeX.fr",
-      "spectateurs": 3,
-      "debut": "2026-12-22T20:28:26Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ariapextv-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "ariesfamily514",
@@ -1889,12 +1889,12 @@
       "sommet_30j": 73,
       "sommet": 73,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Call of Duty: Warzone",
-      "titre": "🔴 2v2 CK w/big 🔴 | !bracket",
-      "spectateurs": 2,
-      "debut": "2026-12-22T22:53:18Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asidu_-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "asmaoms",
@@ -1953,12 +1953,12 @@
       "sommet_30j": 116,
       "sommet": 116,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "World of Warcraft",
+      "titre": "Le Homme Dans Le 10 Hommes❤️‍🔥 |🗡️Best Warrior Fury?🗡️ | ⚔️ PVP ALLIANCE ⚔️ | 🎁 DROPS 🎁 | !SUBGOAL 🚀",
+      "spectateurs": 24,
+      "debut": "2026-12-22T23:56:50Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_astromimitho-640x360.jpg"
     },
     {
       "login": "asuna_nostra",
@@ -2244,7 +2244,7 @@
       "en_direct": true,
       "jeu": "Rainbow Six Siege",
       "titre": "[Ps5|FR] CAM chill émeraude 5 1.61 kd",
-      "spectateurs": 13,
+      "spectateurs": 17,
       "debut": "2026-12-22T19:41:03Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_azox_mitan-640x360.jpg"
     },
@@ -2289,12 +2289,12 @@
       "sommet_30j": 6,
       "sommet": 12,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Call of Duty: Modern Warfare 4",
+      "titre": "🚨🚨🔫MW4 BABY🔫🚨🚨LETS GOOOO👌👌",
+      "spectateurs": 2,
+      "debut": "2026-12-23T01:14:02Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_b0wyerqc-640x360.jpg"
     },
     {
       "login": "b0x_b0x_",
@@ -2305,12 +2305,12 @@
       "sommet_30j": 4,
       "sommet": 6,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Grand Theft Auto VI",
-      "titre": "[QC/FR] GRAND THEFT AUTO VI | CHAPITRE 4",
-      "spectateurs": 1,
-      "debut": "2026-12-22T21:01:48Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_b0x_b0x_-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "b3gnoch3qc",
@@ -2785,12 +2785,12 @@
       "sommet_30j": 26,
       "sommet": 51,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Just Chatting",
-      "titre": "🟥🟨🟦 📺📼 (WTF & GaMe ShOwS) 🔞📺📼 The Price Is Right In The Épicerie With The Robots & Autres Dérapages WTF 🟥🟨🟦",
-      "spectateurs": 19,
-      "debut": "2026-12-22T21:24:27Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_belgabo-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "bell_smasher",
@@ -3041,12 +3041,12 @@
       "sommet_30j": 369,
       "sommet": 476,
       "abonnes": 18166,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto V",
+      "titre": "🔥QC/FR 🔥TDA NOUVEL LA VOIX DU PEUPLE🔥 A MOURIR DE RIRE 🔥QCHS ON TOP 🔥 GASPESIE REPRÉSENTE🔥!sauce !travailler !morts",
+      "spectateurs": 150,
+      "debut": "2026-12-23T02:31:16Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bigbone_qchs-640x360.jpg"
     },
     {
       "login": "biggrim0",
@@ -3330,9 +3330,9 @@
       "sommet": 1002,
       "abonnes": 55567,
       "en_direct": true,
-      "jeu": "Call of Duty: Warzone",
+      "jeu": "Slots",
       "titre": "👑 2VS2 GRIND 👑 SUBS 35% !WG !hypebet",
-      "spectateurs": 76,
+      "spectateurs": 75,
       "debut": "2026-12-22T21:42:35Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_blingcjay-640x360.jpg"
     },
@@ -3425,12 +3425,12 @@
       "sommet_30j": 17,
       "sommet": 33,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "DARK SOULS III",
+      "titre": "[FR/QC] On continue un peu Ds3 ! | 🥔 Go pour les 275 followers 🥔| Stream #175",
+      "spectateurs": 2,
+      "debut": "2026-12-23T01:35:18Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bluesky325-640x360.jpg"
     },
     {
       "login": "blursedqc",
@@ -3508,7 +3508,7 @@
       "en_direct": true,
       "jeu": "Grand Theft Auto VI",
       "titre": "Lets Go !!! Venez chill avec Respect!!",
-      "spectateurs": 4,
+      "spectateurs": 1,
       "debut": "2026-12-22T22:48:04Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bobysplitz-640x360.jpg"
     },
@@ -4273,12 +4273,12 @@
       "sommet_30j": 153,
       "sommet": 209,
       "abonnes": 4359,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "How to Hunt",
+      "titre": "[FR,EN,Qc]👯‍♀️ CaptN & Friends 👯 〰️ 💕Friends Forever💕 〰️ 1440p-60fps",
+      "spectateurs": 28,
+      "debut": "2026-12-23T02:09:15Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_capt_n_bill-640x360.jpg"
     },
     {
       "login": "captainqlf_",
@@ -4593,12 +4593,12 @@
       "sommet_30j": 31,
       "sommet": 96,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Rainbow Six Siege",
+      "titre": "Entrainement | Rank | Solo-Q",
+      "spectateurs": 1,
+      "debut": "2026-12-23T00:52:12Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedrix_qc-640x360.jpg"
     },
     {
       "login": "cedz2144",
@@ -4737,12 +4737,12 @@
       "sommet_30j": 14,
       "sommet": 14,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Path of Exile 2",
+      "titre": "On se met dans le mood de Noël ce soir?",
+      "spectateurs": 5,
+      "debut": "2026-12-23T00:16:23Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chacals_-640x360.jpg"
     },
     {
       "login": "chaoticyunie",
@@ -4931,9 +4931,9 @@
       "abonnes": null,
       "en_direct": true,
       "jeu": "Fortnite",
-      "titre": "// Fortnite //",
+      "titre": "// Fortnite Recharge Ranked //",
       "spectateurs": 1,
-      "debut": "2026-12-22T22:30:51Z",
+      "debut": "2026-12-23T02:21:20Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chatouelo23-640x360.jpg"
     },
     {
@@ -5121,12 +5121,12 @@
       "sommet_30j": 36,
       "sommet": 36,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Dirt Town",
-      "titre": "on samuse sur dirt town",
-      "spectateurs": 0,
-      "debut": "2026-12-22T23:16:18Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chris7qc-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "christophertremb",
@@ -5140,7 +5140,7 @@
       "en_direct": true,
       "jeu": "ROB RUN",
       "titre": "🥷FRESH WIPE DAY 2🥷LE CLAN CLAN🥷 !Clippers",
-      "spectateurs": 75,
+      "spectateurs": 67,
       "debut": "2026-12-22T19:47:02Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_christophertremb-640x360.jpg"
     },
@@ -5233,12 +5233,12 @@
       "sommet_30j": 35,
       "sommet": 35,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Overwatch",
+      "titre": "(18+)[FR,QC] 💯stream sur pc ! On fait les débiles sur over ! Et apreès maybe un brico ou minecraft ! !discord !lurk !tag",
+      "spectateurs": 5,
+      "debut": "2026-12-23T01:54:21Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_clariejeanne-640x360.jpg"
     },
     {
       "login": "classicqc",
@@ -5505,12 +5505,12 @@
       "sommet_30j": 29,
       "sommet": 130,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "ROB RUN",
+      "titre": "Dabz Clan 45/50 Day4 #263 ANS⚜️🍁⚜️#QC/#FR 🍁⚜️🍁#420 🍁⚜️🍁#18+⚜️🍁⚜️",
+      "spectateurs": 5,
+      "debut": "2026-12-23T02:33:24Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_corbivor-640x360.jpg"
     },
     {
       "login": "corentiin34",
@@ -5697,12 +5697,12 @@
       "sommet_30j": 41,
       "sommet": 41,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Call of Duty: Modern Warfare 4",
+      "titre": "on coche la liste jusqu’à l’extraction",
+      "spectateurs": 4,
+      "debut": "2026-12-23T00:07:25Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_crazymetalshow-640x360.jpg"
     },
     {
       "login": "crazyreda",
@@ -5873,12 +5873,12 @@
       "sommet_30j": 9,
       "sommet": 9,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Rocket League",
-      "titre": "FR/EN 🔴 Washed GC gameplay 🔴 WE VIBIN BRUV 🔴 !of !commands",
-      "spectateurs": 1,
-      "debut": "2026-12-22T22:37:41Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_crunchyclick-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "cs_livez",
@@ -5988,7 +5988,7 @@
       "en_direct": true,
       "jeu": "Just Chatting",
       "titre": "🎄Ciné-Cadeaux & Films🎄",
-      "spectateurs": 23,
+      "spectateurs": 39,
       "debut": "2026-12-22T15:32:09Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cybervirus_101-640x360.jpg"
     },
@@ -6129,12 +6129,12 @@
       "sommet_30j": 13,
       "sommet": 17,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "League of Legends",
+      "titre": "Je vends de la coke !",
+      "spectateurs": 3,
+      "debut": "2026-12-23T00:06:12Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dadawinner-640x360.jpg"
     },
     {
       "login": "dagobertqc",
@@ -6145,12 +6145,12 @@
       "sommet_30j": 4,
       "sommet": 5,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Star Wars Outlaws",
+      "titre": "Un \"petit\" stream! (Fr/Qc)",
+      "spectateurs": 2,
+      "debut": "2026-12-23T00:29:03Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dagobertqc-640x360.jpg"
     },
     {
       "login": "daichukii",
@@ -6164,7 +6164,7 @@
       "en_direct": true,
       "jeu": "Just Chatting",
       "titre": "[Vtuber FR/EN] Réact le monde secret du Père Noël, je retombe en enfance!",
-      "spectateurs": 3,
+      "spectateurs": 6,
       "debut": "2026-12-22T20:52:00Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_daichukii-640x360.jpg"
     },
@@ -6273,12 +6273,12 @@
       "sommet_30j": 7,
       "sommet": 8,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "TCG Card Shop Simulator",
+      "titre": "on try un nouveau jeux vien chill!!",
+      "spectateurs": 1,
+      "debut": "2026-12-23T03:08:19Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_danttv67-640x360.jpg"
     },
     {
       "login": "danxpath",
@@ -6353,12 +6353,12 @@
       "sommet_30j": 42,
       "sommet": 42,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Path of Titans",
+      "titre": "(QC,FR) #LesProsNoobZ Qui c'est qui n'a pas de aim? C'est moi! Piou en carton",
+      "spectateurs": 1,
+      "debut": "2026-12-23T00:01:36Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_darkhaidenvtqc-640x360.jpg"
     },
     {
       "login": "darkheartsbeatsfrqc",
@@ -6500,7 +6500,7 @@
       "en_direct": true,
       "jeu": "Moon Sweepers",
       "titre": "(🔞/QC/FR ) DarthOdyssey Ep. 144, on fini la lune et megaman !!! !pb !darthodyssey #challengesrunners",
-      "spectateurs": 17,
+      "spectateurs": 13,
       "debut": "2026-12-22T22:07:22Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dartharcusal-640x360.jpg"
     },
@@ -6513,12 +6513,12 @@
       "sommet_30j": 29,
       "sommet": 29,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "7 Days to Die",
+      "titre": "🥒KEEP ON LOOTING🥒BUFF MOER OU JTE BAN🥒ON JOUE A LOL ENSUITE?🥒TWITCH INTEGRATION🥒ALLEZ TUE MOER🥒",
+      "spectateurs": 17,
+      "debut": "2026-12-23T00:35:31Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_darthsweg-640x360.jpg"
     },
     {
       "login": "dashfiverr",
@@ -6593,12 +6593,12 @@
       "sommet_30j": 106,
       "sommet": 1057,
       "abonnes": 7789,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Just Chatting",
+      "titre": "JE DOIS NETTOYER MARS.. 🪐 FT. MON AGENTE 🔥",
+      "spectateurs": 20,
+      "debut": "2026-12-23T00:03:24Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_davidbellerose-640x360.jpg"
     },
     {
       "login": "davidbroski",
@@ -6609,12 +6609,12 @@
       "sommet_30j": 17,
       "sommet": 17,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "League of Legends",
-      "titre": "RANKED GRIND ENCORE VERS MASTER CA PART!!",
-      "spectateurs": 1,
-      "debut": "2026-12-22T22:08:48Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_davidbroski-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "davpoirier",
@@ -6849,12 +6849,12 @@
       "sommet_30j": 144,
       "sommet": 325,
       "abonnes": 4413,
-      "en_direct": true,
-      "jeu": "Ragnarok Online",
-      "titre": "LVL Up 39 Aujourd'hui. Poe2 Suite avec @gabishpro !liste !selinfo",
-      "spectateurs": 77,
-      "debut": "2026-12-22T10:34:34Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_deinoka-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "dekad3_qc",
@@ -6930,9 +6930,9 @@
       "sommet": 34,
       "abonnes": null,
       "en_direct": true,
-      "jeu": "Yooka-Replaylee",
+      "jeu": "Indiana Jones and the Great Circle",
       "titre": "Salut! Un peu de de tout et de rien! (La suite) [QC-FR/ENG]",
-      "spectateurs": 9,
+      "spectateurs": 6,
       "debut": "2026-12-22T18:47:07Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_deltathecrow-640x360.jpg"
     },
@@ -7057,12 +7057,12 @@
       "sommet_30j": 38,
       "sommet": 45,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Just Chatting",
-      "titre": "🔴DEVINE LE PRIX DES ANNONCES MARKETPLACE🔴",
-      "spectateurs": 7,
-      "debut": "2026-12-22T22:31:40Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_derekztwitch-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "derexx_lndr",
@@ -7234,9 +7234,9 @@
       "sommet": 10,
       "abonnes": null,
       "en_direct": true,
-      "jeu": "Conan Exiles Enhanced",
+      "jeu": "Valheim",
       "titre": "Sea of Thieves P.2/ Conan Exiles Enhanced(Barbaric)P.23 - Cyclopean Halls Final Boss/ Rust/WoW/Megabonk/POE2. PURE GAMING.",
-      "spectateurs": 1,
+      "spectateurs": 2,
       "debut": "2026-12-22T17:16:51Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dheadshot-640x360.jpg"
     },
@@ -7281,12 +7281,12 @@
       "sommet_30j": 52,
       "sommet": 135,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Bearly Brave",
+      "titre": "je me suis mis bel pour notre nuit ensemble ! cmd: !troc #Qc",
+      "spectateurs": 1,
+      "debut": "2026-12-23T02:18:58Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_didzrogue-640x360.jpg"
     },
     {
       "login": "dieulechattv",
@@ -7425,12 +7425,12 @@
       "sommet_30j": 19,
       "sommet": 37,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "God of War",
-      "titre": "🏆 OBJECTIF PLATINE",
-      "spectateurs": 7,
-      "debut": "2026-12-22T22:23:40Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_distancyqc-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "dj_fornoone",
@@ -7585,12 +7585,12 @@
       "sommet_30j": 14,
       "sommet": 14,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Music",
-      "titre": "Joyeuses Fêtes! Happy Holidays!",
-      "spectateurs": 5,
-      "debut": "2026-12-22T22:00:16Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_djjohnnyb1-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "djmoneykey",
@@ -7619,8 +7619,8 @@
       "abonnes": 1017,
       "en_direct": true,
       "jeu": "DJs",
-      "titre": "EARLY TUESDAY EDM BOOST 🎄 LAST STREAM BEFORE CHRISTMAS 🔥 Welcome to Martyland TY raiders :",
-      "spectateurs": 2,
+      "titre": "EARLY TUESDAY EDM BOOST 🎄 LAST STREAM BEFORE CHRISTMAS 🔥 Welcome to Martyland TY raiders : @dj_firechris",
+      "spectateurs": 28,
       "debut": "2026-12-22T23:17:09Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_djmrtn-640x360.jpg"
     },
@@ -7921,12 +7921,12 @@
       "sommet_30j": 15,
       "sommet": 74,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Fortnite",
+      "titre": "[QC/EN] ( Wazzaa ) Ça survit ou quoi !?",
+      "spectateurs": 6,
+      "debut": "2026-12-22T23:52:34Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doubled_daws-640x360.jpg"
     },
     {
       "login": "douteuxtv1",
@@ -7937,12 +7937,12 @@
       "sommet_30j": 353,
       "sommet": 405,
       "abonnes": 10504,
-      "en_direct": true,
-      "jeu": "Just Chatting",
-      "titre": "REDIFFUSION: 70% en rafales jusqu'au 27 décembre à midi",
-      "spectateurs": 34,
-      "debut": "2026-12-21T00:15:32Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_douteuxtv1-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "dovaprince257",
@@ -8097,12 +8097,12 @@
       "sommet_30j": 60,
       "sommet": 62,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Marvel Rivals",
+      "titre": "🖤𝐃𝐫𝐚𝐠𝐮𝐧𝐅𝐚𝐦𝐢𝐥𝐲🤍𝐃𝐎𝐎𝐌𝐒𝐃𝐀𝐘 TROP BON!🕸️sticky sticky!‧₊˚🕷‧₊˚",
+      "spectateurs": 11,
+      "debut": "2026-12-23T03:05:00Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_draguntea-640x360.jpg"
     },
     {
       "login": "drakovyx",
@@ -8273,12 +8273,12 @@
       "sommet_30j": 19,
       "sommet": 1059,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto V",
+      "titre": "gary's back in town ! Ver5city sa part lost ?",
+      "spectateurs": 3,
+      "debut": "2026-12-23T02:34:16Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dspking-640x360.jpg"
     },
     {
       "login": "dteg_qc",
@@ -8561,12 +8561,12 @@
       "sommet_30j": 55,
       "sommet": 55,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "The Legend of Zelda: Ocarina of Time",
-      "titre": "On Continue OOT!",
-      "spectateurs": 1,
-      "debut": "2026-12-22T23:13:44Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ecotec16-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "edam_ame",
@@ -8657,12 +8657,12 @@
       "sommet_30j": 42,
       "sommet": 60,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Split Fiction",
+      "titre": "(QC/FR/EN/18+)😎COLLAB CHAOS @pinkcrevette SPLIT FICTION PART 2🔥TEAM CHAOS🔥 !don",
+      "spectateurs": 5,
+      "debut": "2026-12-22T23:58:20Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_el_jipito-640x360.jpg"
     },
     {
       "login": "el_maldito_conejo",
@@ -8865,12 +8865,12 @@
       "sommet_30j": 23,
       "sommet": 246,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Call of Duty: Modern Warfare 4",
-      "titre": "Call Of Duty MW4, Multi Hardcore Avec Les Copaings !!! | !discord | !youtube | !clip | !sr",
-      "spectateurs": 9,
-      "debut": "2026-12-22T19:55:20Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elpapyto_tv-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "elpic1986",
@@ -9170,9 +9170,9 @@
       "sommet": 31,
       "abonnes": null,
       "en_direct": true,
-      "jeu": "Rocket League",
+      "jeu": "Fandom Master",
       "titre": "[jour31]Subathon !! Des clés steam à gagner tous les jours ! - !4ans sans rater un jour !",
-      "spectateurs": 12,
+      "spectateurs": 9,
       "debut": "2026-12-22T00:59:03Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_espero76-640x360.jpg"
     },
@@ -9220,7 +9220,7 @@
       "en_direct": true,
       "jeu": "RV There Yet?",
       "titre": "On fini de Vibe Code mon App avec une IA Locale !filtre et gaming plus tard | 8000h Tarkov | #Français #English #Techtalk",
-      "spectateurs": 4,
+      "spectateurs": 5,
       "debut": "2026-12-22T16:45:24Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_et34n1ty-640x360.jpg"
     },
@@ -9297,12 +9297,12 @@
       "sommet_30j": 12,
       "sommet": 12,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto VI",
+      "titre": "72/100% 🏆 On complète GTA 6 à fond 💰 Quêtes, défis & secrets 👽 2K 1440p 👁️ FR/QC ⚜️",
+      "spectateurs": 0,
+      "debut": "2026-12-23T03:30:44Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eva_vitea-640x360.jpg"
     },
     {
       "login": "eveoxys",
@@ -9665,12 +9665,12 @@
       "sommet_30j": 29,
       "sommet": 65,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "ROB RUN",
+      "titre": "ROBBER POV BABY🎁 Créer ton compte avec mon lien !hype",
+      "spectateurs": 1,
+      "debut": "2026-12-23T03:13:00Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_faype_-640x360.jpg"
     },
     {
       "login": "fehtus_",
@@ -9697,12 +9697,12 @@
       "sommet_30j": 5,
       "sommet": 5,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "VALORANT",
+      "titre": "(Qc-FR) BLUP BLUP Duo Q Valo avec le Goat Daddy🤭",
+      "spectateurs": 1,
+      "debut": "2026-12-23T01:40:31Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_felififi-640x360.jpg"
     },
     {
       "login": "felixou_nova11",
@@ -9825,12 +9825,12 @@
       "sommet_30j": 894,
       "sommet": 894,
       "abonnes": 2017,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "World of Warcraft",
+      "titre": "FR/QC/ENG)⭐ Raid Barrow deeps 10man ⭐ Le Grind continue!!! ⭐ !Hype⭐ Priest BiS Raid & PvP ⭐",
+      "spectateurs": 26,
+      "debut": "2026-12-22T23:52:26Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fingercut_hydrobudz-640x360.jpg"
     },
     {
       "login": "finkano3d",
@@ -10195,8 +10195,8 @@
       "abonnes": null,
       "en_direct": true,
       "jeu": "Minecraft",
-      "titre": "[Minecraft] Debut d'une duo avec jay",
-      "spectateurs": 3,
+      "titre": "[Minecraft] On commence notre ferme a creeper",
+      "spectateurs": 4,
       "debut": "2026-12-22T18:48:12Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_flyfly110-640x360.jpg"
     },
@@ -10273,12 +10273,12 @@
       "sommet_30j": 4,
       "sommet": 35,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Chess",
-      "titre": "PARTENAIRE YOUTUBE!! COMMENT BATTRE DES JOUEURS PLUS FORTS QUE TOI !🏏",
-      "spectateurs": 1,
-      "debut": "2026-12-22T17:28:42Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foudecheqc-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "fowyqc",
@@ -10385,12 +10385,12 @@
       "sommet_30j": 69,
       "sommet": 104,
       "abonnes": 1070,
-      "en_direct": true,
-      "jeu": "The Evil Within",
-      "titre": "[QC/FR/18+] De l'épeurance pour votre déplaisir | !slut | !toutous | #vacances",
-      "spectateurs": 17,
-      "debut": "2026-12-22T21:46:02Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_franceformeur-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "franckthebestfrl",
@@ -10545,12 +10545,12 @@
       "sommet_30j": 37,
       "sommet": 37,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Just Chatting",
+      "titre": "TUESDAY STREAM AVEC FRIDAY ON ECLATE SA PETEE!!!!!",
+      "spectateurs": 7,
+      "debut": "2026-12-23T01:32:13Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_friday_nightt-640x360.jpg"
     },
     {
       "login": "frisson4",
@@ -10577,12 +10577,12 @@
       "sommet_30j": 19,
       "sommet": 29,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Apex Legends",
+      "titre": "🐸EST-CE QU'ON MONTE DIAMOND CE SOIR CALIK? I APPRENTISSAGE CLAVIER SOURIS | JOUR 79 | APEX RANKED",
+      "spectateurs": 9,
+      "debut": "2026-12-23T00:01:59Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frogzki-640x360.jpg"
     },
     {
       "login": "frostyqc",
@@ -10769,12 +10769,12 @@
       "sommet_30j": 5,
       "sommet": 7,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Apex Legends",
-      "titre": "[ FR.ENG ] OUVERTURE 100 PACK APEX JOKER CHILL",
-      "spectateurs": 1,
-      "debut": "2026-12-22T22:56:40Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gabfromhell_-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "gabishpro",
@@ -10865,12 +10865,12 @@
       "sommet_30j": 29,
       "sommet": 96,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Music",
-      "titre": "Rediffusion: Show Buvette Cité Mirabel",
-      "spectateurs": 11,
-      "debut": "2026-12-22T19:57:19Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gabsmithmusic-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "gaby__38",
@@ -11121,12 +11121,12 @@
       "sommet_30j": 6,
       "sommet": 9,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "SnowRunner",
+      "titre": "On fini a soir ? [Qc/Fr]",
+      "spectateurs": 6,
+      "debut": "2026-12-22T23:29:32Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_geeboyzz-640x360.jpg"
     },
     {
       "login": "geekakujaffa",
@@ -11140,7 +11140,7 @@
       "en_direct": true,
       "jeu": "Assassin's Creed III Remastered",
       "titre": "[Marathon Assassin's creed] Adieu Ezio",
-      "spectateurs": 3,
+      "spectateurs": 1,
       "debut": "2026-12-22T12:00:30Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_geekakujaffa-640x360.jpg"
     },
@@ -11265,12 +11265,12 @@
       "sommet_30j": 1114,
       "sommet": 1114,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Sports",
+      "titre": "[FR/EN] réact CH et WWE + quizz",
+      "spectateurs": 2,
+      "debut": "2026-12-23T00:29:44Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ggthekiller-640x360.jpg"
     },
     {
       "login": "ghabslive",
@@ -11361,12 +11361,12 @@
       "sommet_30j": 3,
       "sommet": 3,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Call of Duty: Warzone",
-      "titre": "18+",
-      "spectateurs": 1,
-      "debut": "2026-12-22T21:55:20Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gitano36tommy-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "glo_papouel_7",
@@ -11393,12 +11393,12 @@
       "sommet_30j": 2,
       "sommet": 5,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "VALORANT",
+      "titre": "Welcome to the ShitShow <3",
+      "spectateurs": 1,
+      "debut": "2026-12-23T02:28:02Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_goblinninja-640x360.jpg"
     },
     {
       "login": "godlygino",
@@ -11425,12 +11425,12 @@
       "sommet_30j": 125,
       "sommet": 200,
       "abonnes": 9709,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto VI",
+      "titre": "!Levelup [QC/FR/ENG] On retourne voir jason pi Lucia!",
+      "spectateurs": 29,
+      "debut": "2026-12-23T02:37:28Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_godpowa-640x360.jpg"
     },
     {
       "login": "goldbud24",
@@ -11489,12 +11489,12 @@
       "sommet_30j": 21,
       "sommet": 65,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Unreal Tournament",
-      "titre": "|18+| Bunnytrack",
-      "spectateurs": 8,
-      "debut": "2026-12-22T22:49:39Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_goodgangqc-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "gordonchaos",
@@ -11569,12 +11569,12 @@
       "sommet_30j": 27,
       "sommet": 27,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Blood Omen 2: Legacy of Kain",
+      "titre": "Ce soir : mardi rétro gaming ! On continue avec acharnement Legacy of Kain : Blood Omen 2 ! Venez participer dans le chat !",
+      "spectateurs": 6,
+      "debut": "2026-12-23T01:01:06Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gozer007-640x360.jpg"
     },
     {
       "login": "gpourgeek",
@@ -11953,12 +11953,12 @@
       "sommet_30j": 15,
       "sommet": 15,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "World of Warcraft",
+      "titre": "Qc/raid barrow deep",
+      "spectateurs": 8,
+      "debut": "2026-12-23T00:48:07Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_halfortinqc-640x360.jpg"
     },
     {
       "login": "hamelbeat",
@@ -11969,12 +11969,12 @@
       "sommet_30j": 35,
       "sommet": 41,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto VI",
+      "titre": "GTA6 | JOUR 10 | Side quest OVER errrrrrything | Canal découverte",
+      "spectateurs": 2,
+      "debut": "2026-12-23T03:03:14Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hamelbeat-640x360.jpg"
     },
     {
       "login": "hammerleight",
@@ -12001,12 +12001,12 @@
       "sommet_30j": 10,
       "sommet": 15,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Special Events",
-      "titre": "Méga Stream de NOEL🎇🎉🎄10 H DE STREAM",
-      "spectateurs": 5,
-      "debut": "2026-12-22T15:10:44Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hanover_tv-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "happyboycoop",
@@ -12241,12 +12241,12 @@
       "sommet_30j": 119,
       "sommet": 136,
       "abonnes": 8636,
-      "en_direct": true,
-      "jeu": "Grand Theft Auto VI",
-      "titre": "Un Nohell un peu criminel hehe Suite de GTA 6! #Qc",
-      "spectateurs": 66,
-      "debut": "2026-12-22T17:11:29Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hellfrank-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "hellsp00k",
@@ -12305,12 +12305,12 @@
       "sommet_30j": 1,
       "sommet": 3,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "League of Legends",
-      "titre": "League of Legend mes tabarnak",
-      "spectateurs": 0,
-      "debut": "2026-12-22T21:35:05Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_herbies44-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "hercoldskin",
@@ -12417,12 +12417,12 @@
       "sommet_30j": 14,
       "sommet": 16,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "World of Warcraft",
+      "titre": "WOW FOREVER avec les BOYZZZZ :) LET'S GOOO !!!!!",
+      "spectateurs": 1,
+      "debut": "2026-12-23T00:15:00Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hightime_-640x360.jpg"
     },
     {
       "login": "hiiskaa",
@@ -12593,12 +12593,12 @@
       "sommet_30j": 53,
       "sommet": 53,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Rainbow Six Siege",
+      "titre": "🔥 R6 RANKED AVEC LES VIEWERS | ON LOCK IN POUR WIN COMME HIER !social !discord !donations",
+      "spectateurs": 3,
+      "debut": "2026-12-23T01:02:10Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hulkqc_gow-640x360.jpg"
     },
     {
       "login": "hunteresportqc",
@@ -12753,12 +12753,12 @@
       "sommet_30j": 95,
       "sommet": 185,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Retro",
+      "titre": "On reviens a nos bonne habitude avec le Shuffle du mardi soir !!!",
+      "spectateurs": 27,
+      "debut": "2026-12-23T01:00:17Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_icydragon1986-640x360.jpg"
     },
     {
       "login": "idgaphe",
@@ -12801,12 +12801,12 @@
       "sommet_30j": 570,
       "sommet": 570,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Phantom Blade Zero",
-      "titre": "On continue l'exploration de l'horrible Village Lu ! 💀",
-      "spectateurs": 10,
-      "debut": "2026-12-22T22:12:39Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_iksley-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "ikutokami",
@@ -12817,12 +12817,12 @@
       "sommet_30j": 51,
       "sommet": 67,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Christmas Bazaar: Manager Simulator",
+      "titre": "+18[ENG/QC-FR]Christmas Bazaar - Manager Simulator + /DrunkenGoddess/WoW/Petit Planet/WoW ?!? !lurk !discord !slapme",
+      "spectateurs": 15,
+      "debut": "2026-12-23T00:59:07Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ikutokami-640x360.jpg"
     },
     {
       "login": "ilgiuffreqc",
@@ -13156,7 +13156,7 @@
       "en_direct": true,
       "jeu": "Grand Theft Auto V",
       "titre": "CHRISTMAS STREAM SUR LERP! | !LERP | !DISCORD",
-      "spectateurs": 6,
+      "spectateurs": 4,
       "debut": "2026-12-22T21:44:24Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_its_mky-640x360.jpg"
     },
@@ -13281,12 +13281,12 @@
       "sommet_30j": 28,
       "sommet": 28,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Dead by Daylight",
+      "titre": "18+(QC/FR) ⭐ |🎄 JOUR 10 EVENT Noël ✨La magie continue, une quête à la fois ! 💜 !wishlist !clip !tip",
+      "spectateurs": 2,
+      "debut": "2026-12-23T01:04:16Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_itsskilly-640x360.jpg"
     },
     {
       "login": "itzcharlotfps",
@@ -13297,12 +13297,12 @@
       "sommet_30j": 9,
       "sommet": 15,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Call of Duty: Modern Warfare 4",
+      "titre": "<pub relax",
+      "spectateurs": 0,
+      "debut": "2026-12-23T03:23:21Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_itzcharlotfps-640x360.jpg"
     },
     {
       "login": "itzmrbro",
@@ -13361,12 +13361,12 @@
       "sommet_30j": 28,
       "sommet": 283,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Path of Exile 2",
+      "titre": "⚔️J-181⚔️ !DROPS - ON COMMENCE LE END-GAME DE POE2 ❗lurk ❗discord ❗pub",
+      "spectateurs": 24,
+      "debut": "2026-12-23T00:00:06Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_itzvestige-640x360.jpg"
     },
     {
       "login": "iwata666",
@@ -13409,12 +13409,12 @@
       "sommet_30j": 16,
       "sommet": 16,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Marvel Rivals",
+      "titre": "Héros, mais pas zéros ! || ❗ discord || [Fr/Qc]",
+      "spectateurs": 2,
+      "debut": "2026-12-23T00:05:12Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_j0qc007-640x360.jpg"
     },
     {
       "login": "j4ybeee_tv",
@@ -13441,12 +13441,12 @@
       "sommet_30j": 45,
       "sommet": 45,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Just Chatting",
+      "titre": "LES TITANS DE LA SURFACE DE GLACE! !youtube !instagram !discord",
+      "spectateurs": 15,
+      "debut": "2026-12-22T23:56:11Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jaaayhh-640x360.jpg"
     },
     {
       "login": "jaactv",
@@ -13585,12 +13585,12 @@
       "sommet_30j": 208,
       "sommet": 208,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto VI",
+      "titre": "DERNIÈRE GAME AVANT NOËL! CANADIENS VS BLUE JACKETS🎄35% OFF SUBS🎄 QC!",
+      "spectateurs": 22,
+      "debut": "2026-12-22T23:52:53Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jangolivetv-640x360.jpg"
     },
     {
       "login": "janrikz",
@@ -13649,12 +13649,12 @@
       "sommet_30j": 59,
       "sommet": 151,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "NHL 27",
-      "titre": "LES COWBOYS FRINGALES 🏒 ROAD TO D1 🔴",
-      "spectateurs": 17,
-      "debut": "2026-12-22T21:01:57Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jay_guerard-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "jay_key_key",
@@ -13873,12 +13873,12 @@
       "sommet_30j": 136,
       "sommet": 555,
       "abonnes": 3949,
-      "en_direct": true,
-      "jeu": "Just Chatting",
-      "titre": "🙏À PRENDRE EN NOTE🙏GALA DES CLIPS MERCREDI LE 30 DÉCEMBRE À 19H🙏ICI MÊME SUR LA CHAÎNE🙏!LECTURE🙏!STRAVA🙏!CLIP🙏",
-      "spectateurs": 88,
-      "debut": "2026-12-22T22:00:14Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jeangouesse-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "jeanrene",
@@ -13908,7 +13908,7 @@
       "en_direct": true,
       "jeu": "Retro",
       "titre": "FR/EN Joyeux Naël, on joue à DKC3!",
-      "spectateurs": 24,
+      "spectateurs": 23,
       "debut": "2026-12-22T20:26:21Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jeedunit-640x360.jpg"
     },
@@ -14001,12 +14001,12 @@
       "sommet_30j": 102,
       "sommet": 428,
       "abonnes": 47027,
-      "en_direct": true,
-      "jeu": "Just Chatting",
-      "titre": "🎄!SUBTREE TIRAGE 1500$ LIVE !!!🎄35% OFF SUBS🎄!SUBTREE !PRIX !FREE",
-      "spectateurs": 93,
-      "debut": "2026-12-22T19:19:52Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jemceee-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "jeremiepotvin",
@@ -14353,12 +14353,12 @@
       "sommet_30j": 41,
       "sommet": 41,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Path of Exile 2",
-      "titre": "FR/QC - What's up doc? 1 boutton pour les contrôler tous!",
-      "spectateurs": 3,
-      "debut": "2026-12-22T22:45:06Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jo_la_brute-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "jobigj",
@@ -14481,12 +14481,12 @@
       "sommet_30j": 53,
       "sommet": 122,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "The Legend of Zelda: Ocarina of Time",
+      "titre": "(18+/FR) DERNIER STREAM avant retour en France ! !socials",
+      "spectateurs": 15,
+      "debut": "2026-12-23T01:10:43Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_johnmicroff-640x360.jpg"
     },
     {
       "login": "johnnaigleqc",
@@ -14513,12 +14513,12 @@
       "sommet_30j": 5,
       "sommet": 37,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Call of Duty",
+      "titre": "LATE WARZONE !! venez jaser on s,amuse !!",
+      "spectateurs": 1,
+      "debut": "2026-12-23T01:54:43Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_johnny_bravoqc-640x360.jpg"
     },
     {
       "login": "johnnygretis",
@@ -14548,7 +14548,7 @@
       "en_direct": true,
       "jeu": "Just Chatting",
       "titre": "VIEILLE TÉVÉE DE NOËL TOUTE LA SOIRÉE!!!",
-      "spectateurs": 3,
+      "spectateurs": 13,
       "debut": "2026-12-22T22:42:54Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_johnnypublicite-640x360.jpg"
     },
@@ -14644,8 +14644,8 @@
       "en_direct": true,
       "jeu": "NHL 27",
       "titre": "{🇫🇷/🇨🇦/QC} LE RETOUR DE NHL27 LA GAGNEEE VENEZ!!! GO POUR PASSER DIAMANT!!!!",
-      "spectateurs": 8,
-      "debut": "2026-12-22T22:49:35Z",
+      "spectateurs": 10,
+      "debut": "2026-12-23T02:47:21Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jookystv-640x360.jpg"
     },
     {
@@ -14657,12 +14657,12 @@
       "sommet_30j": 10,
       "sommet": 10,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "IRL",
-      "titre": "Petite job pour mon cousin ! LETS GO !",
-      "spectateurs": 2,
-      "debut": "2026-12-22T22:22:31Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jootsqc-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "joploo",
@@ -15170,9 +15170,9 @@
       "sommet": 172,
       "abonnes": null,
       "en_direct": true,
-      "jeu": "112 Operator",
-      "titre": "#QC 112 Operator - Jour 3 // 1 tirage à chaque stream durant les vacances! // !tirage !backseat",
-      "spectateurs": 8,
+      "jeu": "STORY OF SEASONS: Grand Bazaar",
+      "titre": "#QC SoS: Grand Bazaar - Jour 18 // 1 tirage à chaque stream durant les vacances! // !tirage !backseat",
+      "spectateurs": 12,
       "debut": "2026-12-22T22:46:02Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaede_qc-640x360.jpg"
     },
@@ -15297,12 +15297,12 @@
       "sommet_30j": 173,
       "sommet": 316,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Grand Theft Auto V",
-      "titre": "[Flashback WL] Ten Savage Tyquand PAPA ?!! !sub !discord !tiktok",
-      "spectateurs": 4,
-      "debut": "2026-12-22T20:44:20Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_karnagevll-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "karojadee",
@@ -15329,12 +15329,12 @@
       "sommet_30j": 55,
       "sommet": 326,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Just Chatting",
+      "titre": "🎅 JOYEUX NOWËL! 🎄Bingo, Kahoot, cadeaux, anecdotes & récap 2026 🎁🤍",
+      "spectateurs": 40,
+      "debut": "2026-12-23T00:50:38Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kat_tharina-640x360.jpg"
     },
     {
       "login": "katas00",
@@ -15409,12 +15409,12 @@
       "sommet_30j": 23,
       "sommet": 44,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Hunt: Showdown 1896",
+      "titre": "QC-FR-EN STREAM 2K À 100000 $, JE PASSE PRESTIGE 52 ! 💰 VIENS VOIR OÙ J'EN SUIS",
+      "spectateurs": 20,
+      "debut": "2026-12-23T02:03:48Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kc_rybac-640x360.jpg"
     },
     {
       "login": "keelllzzz",
@@ -15508,7 +15508,7 @@
       "en_direct": true,
       "jeu": "ROB RUN",
       "titre": "🔥 [ 18+ QC-FR ] RobRun ~ ! Discord 🔥On va essayer de ne pas mourir… mais rien n'est garanti ! 😂",
-      "spectateurs": 3,
+      "spectateurs": 4,
       "debut": "2026-12-22T21:48:35Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kenzo187qc-640x360.jpg"
     },
@@ -15537,12 +15537,12 @@
       "sommet_30j": 2,
       "sommet": 2,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "World of Warcraft",
+      "titre": "[QC/FR] HPRIEST POV - HYJAL 13/13 HARDCORE CORE ! MOOOMNAN",
+      "spectateurs": 1,
+      "debut": "2026-12-23T01:07:58Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kev_robi-640x360.jpg"
     },
     {
       "login": "kevingamingqc",
@@ -15617,12 +15617,12 @@
       "sommet_30j": 34,
       "sommet": 34,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Path of Exile 2",
+      "titre": "(DROPS)Level 80 Grind CHAYULA BABY ! Rejoin les OG du Gaming",
+      "spectateurs": 1,
+      "debut": "2026-12-23T03:29:01Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kevog2-640x360.jpg"
     },
     {
       "login": "keyzelive",
@@ -15953,12 +15953,12 @@
       "sommet_30j": 27,
       "sommet": 38,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Rainbow Six Siege",
+      "titre": "[QC-FR-ENG] Stream Variété! Support your local redfox! Please support our Sub Goal | #ads#UbisoftPartner",
+      "spectateurs": 20,
+      "debut": "2026-12-23T00:58:01Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kingredfoxtv-640x360.jpg"
     },
     {
       "login": "kingselti",
@@ -16097,12 +16097,12 @@
       "sommet_30j": 76,
       "sommet": 154,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "World of Warcraft",
+      "titre": "J'peux Arrêter Quand J'veux ... | Café 420 🔞|",
+      "spectateurs": 13,
+      "debut": "2026-12-23T00:23:11Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_klapptor-640x360.jpg"
     },
     {
       "login": "kliss_qc",
@@ -16260,7 +16260,7 @@
       "en_direct": true,
       "jeu": "Assassin's Creed Odyssey",
       "titre": "🔴 [QC/ENG] On botte le cul au culte de Cosmos :D !!! #TeamCavalerie !Lurk !Discord",
-      "spectateurs": 17,
+      "spectateurs": 21,
       "debut": "2026-12-22T20:59:04Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kr38t3rz-640x360.jpg"
     },
@@ -16513,12 +16513,12 @@
       "sommet_30j": 36,
       "sommet": 111,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Deadlock",
-      "titre": "Meal prep avant le resto🔥!chrome",
-      "spectateurs": 17,
-      "debut": "2026-12-22T21:32:43Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kyzumatv-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "l1t_qc",
@@ -16657,12 +16657,12 @@
       "sommet_30j": 9,
       "sommet": 147,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Just Chatting",
+      "titre": "ÉCOUTONS???",
+      "spectateurs": 3,
+      "debut": "2026-12-22T23:45:15Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_labsqc-640x360.jpg"
     },
     {
       "login": "lachance64",
@@ -16673,12 +16673,12 @@
       "sommet_30j": 20,
       "sommet": 20,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto VI",
+      "titre": "(QC - FR ) 🥦 Je suis perdu dans l'espace 🚀",
+      "spectateurs": 3,
+      "debut": "2026-12-23T00:23:02Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lachance64-640x360.jpg"
     },
     {
       "login": "lachauffeusehfg",
@@ -16737,12 +16737,12 @@
       "sommet_30j": 6,
       "sommet": 6,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Disney Dreamlight Valley",
-      "titre": "👑🕸️ Petite soirée relax en stream!!❤️ 🕷️🕸️[QC/ENG] Team MV❤️🖤🕸️🔞!epic !lurk !social !overwatch !main",
-      "spectateurs": 2,
-      "debut": "2026-12-22T21:09:33Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ladypancakes1722-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "ladyylune",
@@ -16897,12 +16897,12 @@
       "sommet_30j": 12,
       "sommet": 41,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Dead by Daylight",
+      "titre": "⚜️ QC • FR | 6k/hrs |🐾 Allons tenter de survivre avec Diva !! L'IA a donner comme défis à mon chum de sortir au moins une fois en vie. xD",
+      "spectateurs": 3,
+      "debut": "2026-12-23T02:31:53Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lajo_qc-640x360.jpg"
     },
     {
       "login": "lajumelleqc",
@@ -17409,12 +17409,12 @@
       "sommet_30j": 134,
       "sommet": 204,
       "abonnes": 2538,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Music",
+      "titre": "Punk Ta Dose de Noël - D'habitude on a souvent du fun [QC] [18+]",
+      "spectateurs": 27,
+      "debut": "2026-12-23T02:20:45Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_le_bonvieuxtemps-640x360.jpg"
     },
     {
       "login": "le_gym_boy",
@@ -17569,12 +17569,12 @@
       "sommet_30j": 57,
       "sommet": 129,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Fortnite",
+      "titre": "MARDI FORTININI !!! : ORI FINI 100%, FAQUE FORTNITE AVEC JUNIOR IT IS !!! <3 [QC|FR-EN|18+] #ChallengeRunners !commande",
+      "spectateurs": 7,
+      "debut": "2026-12-23T01:56:48Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_le_vrai_patate-640x360.jpg"
     },
     {
       "login": "lea_la_vilaine",
@@ -17589,7 +17589,7 @@
       "jeu": "Grand Theft Auto VI",
       "titre": "Gta❤️",
       "spectateurs": 0,
-      "debut": "2026-12-22T23:04:22Z",
+      "debut": "2026-12-23T03:08:57Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lea_la_vilaine-640x360.jpg"
     },
     {
@@ -17825,12 +17825,12 @@
       "sommet_30j": 8,
       "sommet": 8,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "The Witcher 3: Wild Hunt Remastered",
-      "titre": "🌭 END GAME ON ARRIVE !!! | LA DÉPRESSION SO ON GAME ET ON RELAX | LE MEILLEUR YOUTUBER DU KÉBÈK | BEST CALVITIE AU MONDE | #Qc",
-      "spectateurs": 1,
-      "debut": "2026-12-22T20:45:54Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lecolonelmoutarde_-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "lecopperdino",
@@ -17845,7 +17845,7 @@
       "jeu": "VALORANT",
       "titre": "🦖 Qc 🦖 ranked queue 🦖 COPPERDINO HYPERCARRY 🦖",
       "spectateurs": 1,
-      "debut": "2026-12-22T20:40:29Z",
+      "debut": "2026-12-23T01:46:22Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lecopperdino-640x360.jpg"
     },
     {
@@ -17985,12 +17985,12 @@
       "sommet_30j": 11,
       "sommet": 11,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Grand Theft Auto VI",
-      "titre": "GTA 6 | 60%| DERNIER STREAM AVANT Christmas!!!",
-      "spectateurs": 5,
-      "debut": "2026-12-22T22:27:59Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_legit_richy-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "legongshowtv_",
@@ -18001,12 +18001,12 @@
       "sommet_30j": 99,
       "sommet": 99,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Just Chatting",
+      "titre": "Le GONG SHOW LIVE🔔 | Stand-up QC | Open Mic | Humoristes | !invités",
+      "spectateurs": 18,
+      "debut": "2026-12-23T02:52:24Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_legongshowtv_-640x360.jpg"
     },
     {
       "login": "legrosducoin",
@@ -18161,12 +18161,12 @@
       "sommet_30j": 120,
       "sommet": 148,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Remnant II",
+      "titre": "QC/FR/EN • 1440p | Remnant II 🔥 | Un Souls-like avec des fusils, qu’est-ce qui pourrait mal virer? 😂 | Sponso par goldendjfou33 💜 | !epic",
+      "spectateurs": 16,
+      "debut": "2026-12-23T01:36:12Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lemondedemick-640x360.jpg"
     },
     {
       "login": "lemonspawner",
@@ -18386,9 +18386,9 @@
       "sommet": 133,
       "abonnes": null,
       "en_direct": true,
-      "jeu": "Just Chatting",
+      "jeu": "Fortnite",
       "titre": "18+(FR/EN) On continue Resident evil 0 ce souère pis on fini ça cozy avec Fortnite? (je veux mon skin KIM k | Viens te pozeyyyy et jazeyyy !",
-      "spectateurs": 18,
+      "spectateurs": 8,
       "debut": "2026-12-22T22:42:38Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lescopines_qc-640x360.jpg"
     },
@@ -18513,12 +18513,12 @@
       "sommet_30j": 7,
       "sommet": 10,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Middle-earth: Shadow of War",
+      "titre": "La Terre du Milieu : L'Ombre de la guerre avec Isshiki",
+      "spectateurs": 1,
+      "debut": "2026-12-23T01:00:24Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lesvengeursgeek-640x360.jpg"
     },
     {
       "login": "letempsdegamer",
@@ -18529,12 +18529,12 @@
       "sommet_30j": 113,
       "sommet": 163,
       "abonnes": 1385,
-      "en_direct": true,
-      "jeu": "Donkey Kong 64",
-      "titre": "Venez rire et s'amuser avec nous. !lurk !merch #daredrop",
-      "spectateurs": 46,
-      "debut": "2026-12-22T19:30:32Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_letempsdegamer-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "lethal_qc",
@@ -18689,12 +18689,12 @@
       "sommet_30j": 16,
       "sommet": 16,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Infinity Nikki",
-      "titre": "🔞Chill 💐 ❄️#FR #QC #ENG Abonnez vous à mes YT/TTV 🥰Merci",
-      "spectateurs": 4,
-      "debut": "2026-12-22T20:56:23Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lexfaith33-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "lexfoley",
@@ -18737,12 +18737,12 @@
       "sommet_30j": 28,
       "sommet": 30,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "The Witcher 3: Wild Hunt Remastered",
+      "titre": "[TW3] J'ai pas envie de bosser, on rattrape donc le live JV de Jeudi dernier",
+      "spectateurs": 14,
+      "debut": "2026-12-22T23:44:04Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lezard_joyeux-640x360.jpg"
     },
     {
       "login": "lezorroqc",
@@ -18817,12 +18817,12 @@
       "sommet_30j": 13,
       "sommet": 36,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "I'm Only Sleeping",
+      "titre": "🌟 SLEEP STREAM🌟 – Road to 1M TikTok 🌟 !donate !discord !tiktok !throne",
+      "spectateurs": 4,
+      "debut": "2026-12-23T01:57:10Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lightmare_off-640x360.jpg"
     },
     {
       "login": "lightning_tv752",
@@ -18897,12 +18897,12 @@
       "sommet_30j": 60,
       "sommet": 86,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Dead by Daylight",
-      "titre": "🎁 3x BLOODPOINTS ♡ !socials !DBD !60/40| @LilipopQC",
-      "spectateurs": 27,
-      "debut": "2026-12-22T22:28:36Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilipopqc-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "lilixterorz",
@@ -18980,7 +18980,7 @@
       "en_direct": true,
       "jeu": "Just Chatting",
       "titre": "FR/QC/EN —> !event live spécial de Noël jour 15 : Mixologie timeee🎄🎅🏼 !social !don !horaire",
-      "spectateurs": 27,
+      "spectateurs": 128,
       "debut": "2026-12-22T23:16:45Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lionnely-640x360.jpg"
     },
@@ -18993,12 +18993,12 @@
       "sommet_30j": 251,
       "sommet": 251,
       "abonnes": 1023,
-      "en_direct": true,
-      "jeu": "Star Citizen",
-      "titre": "Nyx 1 je vais tenter de pas mourir : épisode 1 || Gladiator lover ☢️ !corpo !don !giveaway",
-      "spectateurs": 251,
-      "debut": "2026-12-22T19:02:36Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_litrack-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "little_oceane72_vtuber",
@@ -19297,12 +19297,12 @@
       "sommet_30j": 12,
       "sommet": 16,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "ARC Raiders",
+      "titre": "[Level 75 (max): [Explo🔍 , quêtes⚔️, installations📡, blueprints 🖨️] - 🎬 #2898",
+      "spectateurs": 6,
+      "debut": "2026-12-23T01:08:25Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_louis_hermann-640x360.jpg"
     },
     {
       "login": "louisless",
@@ -19505,12 +19505,12 @@
       "sommet_30j": 20,
       "sommet": 26,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Spiritfarer",
-      "titre": "🚢 Il était temps de prendre le large… découverte de Spiritfarer ! ✨",
-      "spectateurs": 14,
-      "debut": "2026-12-22T20:29:09Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucktally-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "luckypants333333",
@@ -19601,12 +19601,12 @@
       "sommet_30j": 141,
       "sommet": 141,
       "abonnes": 7843,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "FANTASIAN Neo Dimension",
+      "titre": "💜 Coup de pied dans le c... On va finir par le finir ce jeu-là!! // !merch #qc #jrpg #vtuberqc",
+      "spectateurs": 45,
+      "debut": "2026-12-23T00:57:25Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lulunetv-640x360.jpg"
     },
     {
       "login": "lumthy",
@@ -19697,12 +19697,12 @@
       "sommet_30j": 4,
       "sommet": 4,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Ghost of Tsushima",
-      "titre": "Stream 7 Ghost of Tsushima :) - Helldiver 2 par la suite ou Project Zomboid idk :)",
-      "spectateurs": 1,
-      "debut": "2026-12-22T17:33:58Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lurple_05-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "luxoristcg",
@@ -19969,12 +19969,12 @@
       "sommet_30j": 6,
       "sommet": 13,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Dead by Daylight",
+      "titre": "🔴Mardi soir DBD et RE3R-- CA PART l !tiktok !donation",
+      "spectateurs": 2,
+      "debut": "2026-12-22T23:34:50Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maddmakstv-640x360.jpg"
     },
     {
       "login": "maegaprod",
@@ -20065,12 +20065,12 @@
       "sommet_30j": 21,
       "sommet": 21,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Call of Duty: Warzone",
-      "titre": "Sur le grind de la pub Qc",
-      "spectateurs": 1,
-      "debut": "2026-12-22T21:57:12Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_magnumwz-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "mahrez_768",
@@ -20161,12 +20161,12 @@
       "sommet_30j": 73,
       "sommet": 173,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto V",
+      "titre": "GTA RP 🚔 Poitras sur Uprising 🚔 Ils font quoi ?! + Nerd Simulator 🤓 #TeamMajor #FaisPasTaMolle",
+      "spectateurs": 38,
+      "debut": "2026-12-23T02:10:04Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_majorpunker-640x360.jpg"
     },
     {
       "login": "majutras",
@@ -20257,12 +20257,12 @@
       "sommet_30j": 14,
       "sommet": 15,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Path of Titans",
-      "titre": "Vien dans le jurassic avec moi :)",
-      "spectateurs": 11,
-      "debut": "2026-12-22T19:34:05Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_malubuluule-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "mamanjoue",
@@ -20369,12 +20369,12 @@
       "sommet_30j": 4,
       "sommet": 5,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "VALORANT",
+      "titre": "QC/FR | CHRISTMAS VIBES",
+      "spectateurs": 1,
+      "debut": "2026-12-23T01:21:12Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_manubossduqc-640x360.jpg"
     },
     {
       "login": "manyread",
@@ -20577,12 +20577,12 @@
       "sommet_30j": 159,
       "sommet": 438,
       "abonnes": 11908,
-      "en_direct": true,
-      "jeu": "IRL",
-      "titre": "MEETUP IRL patin + souper ✨| !canard !stickers",
-      "spectateurs": 123,
-      "debut": "2026-12-22T18:30:26Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maricanne-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "marielime",
@@ -20769,12 +20769,12 @@
       "sommet_30j": 64,
       "sommet": 85,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "iRacing",
-      "titre": "De la course et du plaisir",
-      "spectateurs": 1,
-      "debut": "2026-12-22T23:14:44Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_martialcaptain-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "martin__show",
@@ -20865,12 +20865,12 @@
       "sommet_30j": 160,
       "sommet": 228,
       "abonnes": 7861,
-      "en_direct": true,
-      "jeu": "League of Legends",
-      "titre": "AUCUN PLANNING, M'ENFOU C'EST BIENTÔT LES VACANCES! 🎁🎅 LEAGUE OF LEGENDS ET PEUT-ÊTRE UN PEU DE WOW | FR/EN",
-      "spectateurs": 66,
-      "debut": "2026-12-22T20:24:38Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_martyyvengeance-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "marvin_qchs",
@@ -20881,12 +20881,12 @@
       "sommet_30j": 5,
       "sommet": 5,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Fortnite",
-      "titre": "Elbows Up sur Fortnite",
-      "spectateurs": 2,
-      "debut": "2026-12-22T22:38:30Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_marvin_qchs-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "marypou",
@@ -20913,12 +20913,12 @@
       "sommet_30j": 56,
       "sommet": 151,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "ARC Raiders",
-      "titre": "FR/ENG ✅ PvE | Drops ✅ Last stream of 2026! ⭐ Rank: Hotshot ⭐ | !gt !levelup",
-      "spectateurs": 1,
-      "debut": "2026-12-22T23:13:15Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maryyaddams-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "masoukiiiii",
@@ -20977,12 +20977,12 @@
       "sommet_30j": 18,
       "sommet": 18,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto VI",
+      "titre": "GTA 6, by le plus bg twitch Masterdiogene",
+      "spectateurs": 1,
+      "debut": "2026-12-23T01:48:14Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_masterdiogene-640x360.jpg"
     },
     {
       "login": "masterjayqc",
@@ -21140,7 +21140,7 @@
       "en_direct": true,
       "jeu": "Just Chatting",
       "titre": "TEMPS LIMITE ATTEINT 👏 SUBATHON 24/7 |👏 FIN: 23/12/2026 à 17H | BADGES EXCLUSIFS 🎁 !subathon",
-      "spectateurs": 496,
+      "spectateurs": 333,
       "debut": "2026-12-22T05:03:04Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_math6tv-640x360.jpg"
     },
@@ -21153,12 +21153,12 @@
       "sommet_30j": 22,
       "sommet": 22,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Rainbow Six Siege",
+      "titre": "R6 Siege lvl 2156 PS5 Qc🎮No need ACOG Shlackattack🎮",
+      "spectateurs": 1,
+      "debut": "2026-12-23T02:31:02Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mathgb19-640x360.jpg"
     },
     {
       "login": "mathis_ray",
@@ -21281,12 +21281,12 @@
       "sommet_30j": 22,
       "sommet": 22,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Fortnite",
-      "titre": "Viens joué avec nous 🔥🫣🔥",
-      "spectateurs": 6,
-      "debut": "2026-12-22T19:45:46Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_matthix155-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "matthymmons",
@@ -21377,12 +21377,12 @@
       "sommet_30j": 14,
       "sommet": 20,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Slots",
-      "titre": "💪on jase et on gamble sur Hype !!!🎰📍 IG : Maxdoucet._ ‼️📸",
-      "spectateurs": 19,
-      "debut": "2026-12-22T23:02:30Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maxdoucetttv-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "maxence_ggs",
@@ -21441,12 +21441,12 @@
       "sommet_30j": 4,
       "sommet": 17,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Marvel's Wolverine",
+      "titre": "la belle romance c’est sûr qu’on va se faire déranger",
+      "spectateurs": 2,
+      "debut": "2026-12-23T03:24:08Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maximus_le_demon-640x360.jpg"
     },
     {
       "login": "mazxqc",
@@ -21588,7 +21588,7 @@
       "en_direct": true,
       "jeu": "Clair Obscur: Expedition 33",
       "titre": "Mardi petite soirée Clair Obscur : Expédition 33.",
-      "spectateurs": 1,
+      "spectateurs": 3,
       "debut": "2026-12-22T23:12:50Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_megaflyy-640x360.jpg"
     },
@@ -21633,12 +21633,12 @@
       "sommet_30j": 21,
       "sommet": 21,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Just Chatting",
+      "titre": "💜💜✨[(QC|FR|EN)(18+)((Multi/solo)) 💜💜**Episode et Gaming ** !discord !steam",
+      "spectateurs": 3,
+      "debut": "2026-12-23T02:25:37Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mela_nie_b34-640x360.jpg"
     },
     {
       "login": "melkylaf",
@@ -21649,12 +21649,12 @@
       "sommet_30j": 677,
       "sommet": 1988,
       "abonnes": 2516,
-      "en_direct": true,
-      "jeu": "IRL",
-      "titre": "🍽️ ON VA CHERCHER À MANGER 🍽️RAMÈNE TOI 🍽️",
-      "spectateurs": 33,
-      "debut": "2026-12-22T20:29:02Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melkylaf-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "melodrastik",
@@ -21665,12 +21665,12 @@
       "sommet_30j": 60,
       "sommet": 282,
       "abonnes": 3691,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "DJs",
+      "titre": "The Drastik Show #199 Merci raiders @lyper22 @kuru_the_weirdo @darsch",
+      "spectateurs": 75,
+      "debut": "2026-12-23T00:31:59Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melodrastik-640x360.jpg"
     },
     {
       "login": "melonroyal",
@@ -21697,12 +21697,12 @@
       "sommet_30j": 14,
       "sommet": 14,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Moon Sweepers",
+      "titre": "[QC/FR/EN] [+18] Mais qui a autant salit la lune?!?",
+      "spectateurs": 6,
+      "debut": "2026-12-22T23:58:15Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_memlatouriste-640x360.jpg"
     },
     {
       "login": "memoriaqc",
@@ -21860,7 +21860,7 @@
       "en_direct": true,
       "jeu": "Retro",
       "titre": "Le stream du nouveau slip",
-      "spectateurs": 12,
+      "spectateurs": 18,
       "debut": "2026-12-22T22:44:45Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mezzrim-640x360.jpg"
     },
@@ -21889,12 +21889,12 @@
       "sommet_30j": 0,
       "sommet": 9,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Overwatch",
+      "titre": "QC/EN✨🌙Les Vacances BABYYYY🌙✨",
+      "spectateurs": 10,
+      "debut": "2026-12-23T00:24:19Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miawmiix-640x360.jpg"
     },
     {
       "login": "michaebarrette",
@@ -21905,12 +21905,12 @@
       "sommet_30j": 3,
       "sommet": 5,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "THE FINALS",
+      "titre": "Coquette",
+      "spectateurs": 0,
+      "debut": "2026-12-23T03:16:42Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_michaebarrette-640x360.jpg"
     },
     {
       "login": "michaelroi",
@@ -22161,12 +22161,12 @@
       "sommet_30j": 25,
       "sommet": 28,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "League of Legends",
+      "titre": "[Fr/eng] Scrim! Est-ce que notre team trouvera la victoire?",
+      "spectateurs": 11,
+      "debut": "2026-12-23T00:15:35Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miirosca-640x360.jpg"
     },
     {
       "login": "mijogazelle",
@@ -22226,10 +22226,10 @@
       "sommet": 25,
       "abonnes": null,
       "en_direct": true,
-      "jeu": "Rust",
-      "titre": "🎄🎁 CoinFuryTv RustMas 2026 🎁🎄 / ⚜️ QUÉBEC ⚜️ / 💎 THE NOOB CREW 💎 / 🇨🇦 THE MENACE FROM THE GREAT WHITE NORTH 🇨🇦 /",
-      "spectateurs": 5,
-      "debut": "2026-12-22T20:36:36Z",
+      "jeu": "Grand Theft Auto VI",
+      "titre": "🌴💰 GTA VI 💰🌴 / ⚜️ QUÉBEC ⚜️ / 💎 THE NOOB CREW 💎 / 🇨🇦 THE MENACE FROM THE GREAT WHITE NORTH 🇨🇦 /",
+      "spectateurs": 8,
+      "debut": "2026-12-23T03:17:28Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mike_le_noob_-640x360.jpg"
     },
     {
@@ -22243,8 +22243,8 @@
       "abonnes": null,
       "en_direct": true,
       "jeu": "Special Events",
-      "titre": "Diffusion jusqu'à l'année prochaine! JOUR 4 : TEMPS DE CHIEN S2",
-      "spectateurs": 40,
+      "titre": "Diffusion jusqu'à l'année prochaine! JOUR 4 : LA LÉGENDE DU GROS POISSON",
+      "spectateurs": 36,
       "debut": "2026-12-22T00:12:30Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikee_gee_lgca-640x360.jpg"
     },
@@ -22385,12 +22385,12 @@
       "sommet_30j": 32,
       "sommet": 32,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Old School RuneScape",
-      "titre": "HARDCORE WORLD // 2nd Life.. !death",
-      "spectateurs": 4,
-      "debut": "2026-12-22T18:28:07Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mini_yoyo-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "minion42069",
@@ -22465,12 +22465,12 @@
       "sommet_30j": 6,
       "sommet": 17,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "ROB RUN",
+      "titre": "ON ESPÈRE FAIRE DES PROFITS!!!",
+      "spectateurs": 2,
+      "debut": "2026-12-23T01:22:54Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mirageqc-640x360.jpg"
     },
     {
       "login": "mirano34",
@@ -22593,12 +22593,12 @@
       "sommet_30j": 51,
       "sommet": 56,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Just Chatting",
-      "titre": "Ne soit pas seul pendant le temps des fêtes, viens chiller avec nous ! - !Throne !merch !vote - FR/QC/ENG",
-      "spectateurs": 17,
-      "debut": "2026-12-22T17:09:37Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_misslouvely-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "misslunevt",
@@ -22609,12 +22609,12 @@
       "sommet_30j": 26,
       "sommet": 43,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Minecraft",
-      "titre": "🐸🌙[FR/QC/EN] DERNIER STREAM DE L'ANNÉE et GROSSE ANNONCE | Survie Minecraft & soirée Jackbox avec vous !discord !lurk",
-      "spectateurs": 15,
-      "debut": "2026-12-22T23:00:46Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_misslunevt-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "misslyliee",
@@ -22753,12 +22753,12 @@
       "sommet_30j": 0,
       "sommet": 5,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto V",
+      "titre": "[QC/FR] Claude Bouchard en civil : sur nordik state | GTA RP",
+      "spectateurs": 3,
+      "debut": "2026-12-23T03:19:47Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mixpark-640x360.jpg"
     },
     {
       "login": "mizotv_",
@@ -22913,12 +22913,12 @@
       "sommet_30j": 45,
       "sommet": 56,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Art",
+      "titre": "WAA On fait le cadeau pour mon géniteur en faisiant un clin d'oeil à une de ses créations qui est plus vielle que presque tout le monde ici!",
+      "spectateurs": 20,
+      "debut": "2026-12-23T00:18:36Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mokkwa-640x360.jpg"
     },
     {
       "login": "moliman22",
@@ -23057,12 +23057,12 @@
       "sommet_30j": 12,
       "sommet": 25,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Music",
+      "titre": "chantons! | QC/EN/ES | 18-420",
+      "spectateurs": 1,
+      "debut": "2026-12-23T01:49:53Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_monsieurmathieugingras-640x360.jpg"
     },
     {
       "login": "monsieurpl",
@@ -23137,12 +23137,12 @@
       "sommet_30j": 4,
       "sommet": 13,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto VI",
+      "titre": "Merci d' avoir choisi ma chaine bon divertissement et oublier pas de t'abonner",
+      "spectateurs": 0,
+      "debut": "2026-12-23T03:31:07Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_monsterxenergyqc-640x360.jpg"
     },
     {
       "login": "moon___ttv",
@@ -23185,12 +23185,12 @@
       "sommet_30j": 122,
       "sommet": 122,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Escape Academy",
+      "titre": "[QC/FR🔞] NEW GAME : ON S'ÉCHAPPE DE L'ACADÉMIE ? OUI, NON, PEUT-ÊTRE ?? ft @reacthd / !discord !lurk !puzzle !love #Teamvalth",
+      "spectateurs": 21,
+      "debut": "2026-12-23T01:25:38Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moonlightxgg-640x360.jpg"
     },
     {
       "login": "mordhred",
@@ -23265,12 +23265,12 @@
       "sommet_30j": 95,
       "sommet": 142,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Final Fantasy IV",
-      "titre": "PAS LE TEMPS DE NIAISER, IL NOUS FAUT LE 4eme CRISTAL ! 🛶 Final Fantasy 4 [Part 03] ⚠️ NO BACKSEAT",
-      "spectateurs": 11,
-      "debut": "2026-12-22T20:00:19Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mortuetv-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "motyquebecois",
@@ -23281,12 +23281,12 @@
       "sommet_30j": 3,
       "sommet": 8,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Tape to Tape",
+      "titre": "(QC/FR/EN) Du Hockey a soir sur Tape to Tape",
+      "spectateurs": 1,
+      "debut": "2026-12-23T02:29:57Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_motyquebecois-640x360.jpg"
     },
     {
       "login": "mounirr10",
@@ -23426,10 +23426,10 @@
       "sommet": 6,
       "abonnes": null,
       "en_direct": true,
-      "jeu": "Call of Duty: WWII",
+      "jeu": "Grand Theft Auto V",
       "titre": "(^_^)",
-      "spectateurs": 2,
-      "debut": "2026-12-22T19:18:11Z",
+      "spectateurs": 1,
+      "debut": "2026-12-22T23:56:52Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mrbean42qc-640x360.jpg"
     },
     {
@@ -23649,12 +23649,12 @@
       "sommet_30j": 13,
       "sommet": 13,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "World of Warcraft",
+      "titre": "@amarie995 ma encore forcé a jouer! | !discord !dubby",
+      "spectateurs": 6,
+      "debut": "2026-12-23T02:45:49Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mrlutinfous-640x360.jpg"
     },
     {
       "login": "mrmarqui00",
@@ -23729,12 +23729,12 @@
       "sommet_30j": 1,
       "sommet": 4,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "How 2 Escape",
+      "titre": "cs chill joyeux noel",
+      "spectateurs": 1,
+      "debut": "2026-12-23T00:20:39Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mrpouce09-640x360.jpg"
     },
     {
       "login": "mrquoty",
@@ -23857,12 +23857,12 @@
       "sommet_30j": 5,
       "sommet": 7,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Minecraft",
-      "titre": "Tic et Tac ont enfin leur village… les problèmes commencent ! | Épisode 5",
-      "spectateurs": 1,
-      "debut": "2026-12-22T20:36:02Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mtl2412-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "mtlcalientemixsession",
@@ -23985,12 +23985,12 @@
       "sommet_30j": 21,
       "sommet": 34,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Overwatch",
+      "titre": "[QC-FR-🔞] Qui c'est qui n'a pas de aim? C'est moi! Piou piou piou❤️ #LesProsNoobZ @ptitdmon_resident",
+      "spectateurs": 8,
+      "debut": "2026-12-23T00:45:25Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_murky_a-640x360.jpg"
     },
     {
       "login": "mxgangel_qc",
@@ -24305,12 +24305,12 @@
       "sommet_30j": 6,
       "sommet": 6,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "ARK: Survival Evolved",
-      "titre": "Ice cave ça passe ou ça casse",
-      "spectateurs": 3,
-      "debut": "2026-12-22T19:15:55Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_natedagamer81-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "natewolfqc",
@@ -24657,12 +24657,12 @@
       "sommet_30j": 11,
       "sommet": 31,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "The Elder Scrolls V: Skyrim - Special Edition",
-      "titre": "✧Skyrim Yay✧ | !Discord !Huard !lurk !VQN",
-      "spectateurs": 3,
-      "debut": "2026-12-22T22:12:50Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_neptunevermilion-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "neptuniangodess",
@@ -24769,12 +24769,12 @@
       "sommet_30j": 166,
       "sommet": 333,
       "abonnes": 11829,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Special Events",
+      "titre": "Cinev Cadeau : Le Grinch 2 : À la rescousse de Noël #vraigamer",
+      "spectateurs": 76,
+      "debut": "2026-12-23T01:06:45Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nevroze-640x360.jpg"
     },
     {
       "login": "nexiiroxnova",
@@ -25361,12 +25361,12 @@
       "sommet_30j": 7,
       "sommet": 7,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Battlefield 6",
+      "titre": "🔥PRO Warzone sur RedSec 🔥 ‼️ 🔫 !discord !sensi",
+      "spectateurs": 1,
+      "debut": "2026-12-23T00:58:26Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_notzippo_-640x360.jpg"
     },
     {
       "login": "noumyy_",
@@ -25729,12 +25729,12 @@
       "sommet_30j": 27,
       "sommet": 84,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Animal Shelter 2",
-      "titre": "🐾 Ce soir, on ouvre notre refuge sur Animal Shelter avec @kokoro_guardian ! 🐶🐱 Nos premiers pensionnaires nous attendent 💕",
-      "spectateurs": 10,
-      "debut": "2026-12-22T18:37:07Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_octa_tigresse-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "octotem",
@@ -25953,12 +25953,12 @@
       "sommet_30j": 3,
       "sommet": 3,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "CarX Drift Racing Online",
+      "titre": "Live chill Carx drift racing online",
+      "spectateurs": 1,
+      "debut": "2026-12-23T02:05:04Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_olitibo111-640x360.jpg"
     },
     {
       "login": "oliver_nova11",
@@ -26129,12 +26129,12 @@
       "sommet_30j": 25,
       "sommet": 29,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Smalland: Survive the Wilds",
+      "titre": "(FR XBOX DROP)CHILL !lurk !popkard",
+      "spectateurs": 4,
+      "debut": "2026-12-23T01:29:29Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oogabouoo-640x360.jpg"
     },
     {
       "login": "ookaman",
@@ -26161,12 +26161,12 @@
       "sommet_30j": 8,
       "sommet": 8,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Rainbow Six Siege",
-      "titre": "SOLO Q RANK | 🚀 ROAD TO 1K | ⚜️ QC/FR",
-      "spectateurs": 2,
-      "debut": "2026-12-22T19:17:21Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_orbital_kd-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "osdepoulet",
@@ -26209,12 +26209,12 @@
       "sommet_30j": 8,
       "sommet": 37,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "One Piece Card Game",
-      "titre": "One piece TCG : achat de carte en live",
-      "spectateurs": 6,
-      "debut": "2026-12-22T23:01:43Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oto_officiel-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "ottervania",
@@ -26289,12 +26289,12 @@
       "sommet_30j": 58,
       "sommet": 89,
       "abonnes": 24297,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Overwatch",
+      "titre": "HRP INC. LES ACTIONNAIRES AUX COMMANDES LÀ ! www.HRPINC.ca #RENQC 📼 🔞",
+      "spectateurs": 17,
+      "debut": "2026-12-23T02:28:09Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p4sc4l-640x360.jpg"
     },
     {
       "login": "pachlam",
@@ -26452,7 +26452,7 @@
       "en_direct": true,
       "jeu": "Red Dead Redemption II",
       "titre": "Toutes les saccoches... #clan #leretourdesclans #québec",
-      "spectateurs": 3,
+      "spectateurs": 2,
       "debut": "2026-12-22T14:24:18Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_papastephane-640x360.jpg"
     },
@@ -26532,7 +26532,7 @@
       "en_direct": true,
       "jeu": "World of Warcraft",
       "titre": "🔥 Buffed ⚔️ Forever QC ⚜️",
-      "spectateurs": 9,
+      "spectateurs": 13,
       "debut": "2026-12-22T20:25:43Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_papyj0ker-640x360.jpg"
     },
@@ -26545,12 +26545,12 @@
       "sommet_30j": 11,
       "sommet": 27,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "League of Legends",
-      "titre": "Solo Q ~ FR/EN ~ TTS !tiktok !discord",
-      "spectateurs": 4,
-      "debut": "2026-12-22T21:30:10Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_paradox__qc-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "parya22_",
@@ -26788,7 +26788,7 @@
       "en_direct": true,
       "jeu": "Medieval Dynasty",
       "titre": "[QC] Ma Nouvelle-France !",
-      "spectateurs": 2,
+      "spectateurs": 3,
       "debut": "2026-12-22T21:40:41Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_peehell-640x360.jpg"
     },
@@ -26977,12 +26977,12 @@
       "sommet_30j": 4,
       "sommet": 8,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Drunken Goddess Reflux",
+      "titre": "je sais pas quoi faire. -QC/FR/EN-",
+      "spectateurs": 1,
+      "debut": "2026-12-23T02:12:35Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_phoenixlefunk-640x360.jpg"
     },
     {
       "login": "phoenixleone",
@@ -27282,10 +27282,10 @@
       "sommet": 11,
       "abonnes": null,
       "en_direct": true,
-      "jeu": "I'm Only Sleeping",
-      "titre": "QC FR ON Débute sur wow",
+      "jeu": "Sports",
+      "titre": "QC FR HABS VS COLOMBUS",
       "spectateurs": 2,
-      "debut": "2026-12-22T12:10:53Z",
+      "debut": "2026-12-23T01:03:25Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pompidouqc-640x360.jpg"
     },
     {
@@ -27297,12 +27297,12 @@
       "sommet_30j": 6,
       "sommet": 43,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto V",
+      "titre": "[dev] Robert Walker [QC/FR] [PC] !fivem !discord et plus",
+      "spectateurs": 1,
+      "debut": "2026-12-23T03:21:18Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pompierquebec-640x360.jpg"
     },
     {
       "login": "poof_le_chat",
@@ -27329,12 +27329,12 @@
       "sommet_30j": 15,
       "sommet": 15,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Call of Duty: Modern Warfare 4",
+      "titre": "🔥DMZ ! avec les CHUM !",
+      "spectateurs": 2,
+      "debut": "2026-12-23T00:29:39Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_popalau-640x360.jpg"
     },
     {
       "login": "popola51450",
@@ -27412,7 +27412,7 @@
       "en_direct": true,
       "jeu": "Grand Theft Auto VI",
       "titre": "✨💖🌸",
-      "spectateurs": 2,
+      "spectateurs": 1,
       "debut": "2026-12-22T21:34:18Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_preciiieuse-640x360.jpg"
     },
@@ -27521,12 +27521,12 @@
       "sommet_30j": 9,
       "sommet": 9,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Overwatch",
+      "titre": "[FR/QC] ☁️ Viens passer un bon moment | psychocat911 🐾",
+      "spectateurs": 1,
+      "debut": "2026-12-23T01:53:41Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_psychocat911-640x360.jpg"
     },
     {
       "login": "psychoow0lf",
@@ -27537,12 +27537,12 @@
       "sommet_30j": 12,
       "sommet": 18,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "NTE: Neverness to Everness",
+      "titre": "🔞[Qc/Fr]🐺 - Nouveauté sur NTE + Découverte Silver Palace ~❗Social ❗InStreamly ❗SR ❗Lurk",
+      "spectateurs": 2,
+      "debut": "2026-12-23T02:29:31Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_psychoow0lf-640x360.jpg"
     },
     {
       "login": "ptitmathys",
@@ -27636,7 +27636,7 @@
       "en_direct": true,
       "jeu": "Hogwarts Legacy",
       "titre": "[Runaria RP] Hogward legacy rp ! S1 Ep9 !!! Louis Dubois // Marius De Valserac !",
-      "spectateurs": 13,
+      "spectateurs": 22,
       "debut": "2026-12-22T20:52:03Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pyrnafun-640x360.jpg"
     },
@@ -27729,12 +27729,12 @@
       "sommet_30j": 33,
       "sommet": 56,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Split Fiction",
-      "titre": "📖2 QUÉBÉCOIS .. 2 PERSONNALITÉS... 2 CAMÉRAS SUR LE STREAM 🎥 ❗Social❗Discord",
-      "spectateurs": 5,
-      "debut": "2026-12-22T22:42:13Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_qc_misterd-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "qc3r",
@@ -27745,12 +27745,12 @@
       "sommet_30j": 5,
       "sommet": 5,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "EA Sports FC 27",
+      "titre": "🇨🇦 Québécois 🇨🇦 is back 🇨🇦",
+      "spectateurs": 1,
+      "debut": "2026-12-23T01:34:24Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_qc3r-640x360.jpg"
     },
     {
       "login": "qcbrandon223134",
@@ -27761,12 +27761,12 @@
       "sommet_30j": 4,
       "sommet": 6,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "NHL 26",
-      "titre": "Livee",
-      "spectateurs": 1,
-      "debut": "2026-12-22T19:31:22Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_qcbrandon223134-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "qccayaqc",
@@ -27793,12 +27793,12 @@
       "sommet_30j": 18,
       "sommet": 101,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Dead by Daylight",
+      "titre": "Jva tellement mourir!!!!! Viens jaser!",
+      "spectateurs": 6,
+      "debut": "2026-12-23T02:31:52Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_qcdiva692-640x360.jpg"
     },
     {
       "login": "qcdrava",
@@ -27812,7 +27812,7 @@
       "en_direct": true,
       "jeu": "Hollow Knight",
       "titre": "(Qc-Fr) Hollow Knight on the road pour 400 avant la nouvelle année ? Installez-vous, on vous attend! (!Lurk !pb !discord)",
-      "spectateurs": 7,
+      "spectateurs": 22,
       "debut": "2026-12-22T22:49:11Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_qcdrava-640x360.jpg"
     },
@@ -27905,12 +27905,12 @@
       "sommet_30j": 56,
       "sommet": 61,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Dirt Town",
+      "titre": "FR/EN! Come with us! Lets Gol!!!discord !!",
+      "spectateurs": 6,
+      "debut": "2026-12-23T02:32:38Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_qctylex-640x360.jpg"
     },
     {
       "login": "quatte",
@@ -28209,12 +28209,12 @@
       "sommet_30j": 28,
       "sommet": 505,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Phasmophobia",
+      "titre": "[Qc/fr] Qui va mourir en premier ce soir ? Placez vos paris ! 💀🎲",
+      "spectateurs": 11,
+      "debut": "2026-12-23T00:06:49Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ragzod-640x360.jpg"
     },
     {
       "login": "raichuttvqc",
@@ -28241,12 +28241,12 @@
       "sommet_30j": 32,
       "sommet": 32,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Sniper Ghost Warrior Contracts 2",
-      "titre": "🌑😅 Deux jeux, zéro discrétion… ça promet ! 🥷🔥 #laCavalerie #LataninièredeRrrenarde #cedbastos #SunnyFoxGaming",
-      "spectateurs": 5,
-      "debut": "2026-12-22T22:01:03Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raimko_-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "rainuchiha514",
@@ -28577,12 +28577,12 @@
       "sommet_30j": 14,
       "sommet": 22,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "World of Warcraft",
+      "titre": "QC-FR-EN LVLING FROST MAGE",
+      "spectateurs": 2,
+      "debut": "2026-12-23T01:24:12Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_relapse1449-640x360.jpg"
     },
     {
       "login": "retr0creed",
@@ -28625,12 +28625,12 @@
       "sommet_30j": 87,
       "sommet": 169,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Dead to Rights",
+      "titre": "Dead To Rights (Xbox) // Stream 1",
+      "spectateurs": 6,
+      "debut": "2026-12-23T03:07:34Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_retro4everqc-640x360.jpg"
     },
     {
       "login": "retrovgqc",
@@ -28657,12 +28657,12 @@
       "sommet_30j": 9,
       "sommet": 9,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Retro",
-      "titre": "RETRO NES/SNES/GENESIS EN/FR",
-      "spectateurs": 1,
-      "debut": "2026-12-22T23:04:23Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_retrowolftv-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "rexofficiel404",
@@ -28801,12 +28801,12 @@
       "sommet_30j": 3,
       "sommet": 4,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "NHL 27",
-      "titre": "A quoi je joue",
-      "spectateurs": 0,
-      "debut": "2026-12-22T22:31:06Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_richylal53-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "ricksupergamer",
@@ -28818,10 +28818,10 @@
       "sommet": 3,
       "abonnes": null,
       "en_direct": true,
-      "jeu": "Grand Theft Auto VI",
+      "jeu": "NHL 27",
       "titre": "Gta 6 SMA Quadstick",
       "spectateurs": 1,
-      "debut": "2026-12-22T08:33:16Z",
+      "debut": "2026-12-23T02:31:08Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ricksupergamer-640x360.jpg"
     },
     {
@@ -29169,12 +29169,12 @@
       "sommet_30j": 65,
       "sommet": 80,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "NHL 27",
-      "titre": "Bon matin ! Theme TEAM Ranked",
-      "spectateurs": 30,
-      "debut": "2026-12-22T21:13:35Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_roots_serge_nhl-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "rostre_triedre",
@@ -29345,12 +29345,12 @@
       "sommet_30j": 10,
       "sommet": 14,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Drunken Goddess Reflux",
+      "titre": "On poursuits l'indigame du moment, Drunken Goddess Reflux!",
+      "spectateurs": 2,
+      "debut": "2026-12-23T03:30:17Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ruminasu13-640x360.jpg"
     },
     {
       "login": "rvg_fenyco",
@@ -29633,12 +29633,12 @@
       "sommet_30j": 35,
       "sommet": 35,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Rainbow Six Siege",
+      "titre": "vibe",
+      "spectateurs": 2,
+      "debut": "2026-12-23T01:36:09Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sadmonk3-640x360.jpg"
     },
     {
       "login": "saerwen2424",
@@ -29905,12 +29905,12 @@
       "sommet_30j": 21,
       "sommet": 25,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Escape from Tarkov",
+      "titre": "[QC/FR/EN] #SAVEMASSEFFECT Un P'tit live random?!",
+      "spectateurs": 5,
+      "debut": "2026-12-23T00:41:40Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sartaziel-640x360.jpg"
     },
     {
       "login": "sartujqc",
@@ -30001,12 +30001,12 @@
       "sommet_30j": 15,
       "sommet": 68,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Slots",
+      "titre": "🍀 ROUND 8 STREAMER TOUNEMENT SPIN & BUY JOIN US 🎰❗MINDLOW❗MAP ❗DISCORD",
+      "spectateurs": 4,
+      "debut": "2026-12-23T01:08:38Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_savyyug-640x360.jpg"
     },
     {
       "login": "saynjon",
@@ -30097,12 +30097,12 @@
       "sommet_30j": 4,
       "sommet": 4,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Wuthering Waves",
-      "titre": "🎮 ☕",
-      "spectateurs": 0,
-      "debut": "2026-12-22T22:19:53Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_scathachmage-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "sciencesalacarte",
@@ -30209,12 +30209,12 @@
       "sommet_30j": 6,
       "sommet": 7,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Minecraft",
+      "titre": "3:01:47 (FR/EN) Minecraft Tuesday?? Cobbleverse time!!!",
+      "spectateurs": 1,
+      "debut": "2026-12-22T23:45:41Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_scyo_3d-640x360.jpg"
     },
     {
       "login": "seausau",
@@ -30737,12 +30737,12 @@
       "sommet_30j": 88,
       "sommet": 101,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Dead by Daylight",
+      "titre": "[DROPS] CHILL TO THE BONE 🥶",
+      "spectateurs": 12,
+      "debut": "2026-12-23T01:27:45Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shreddiefreddy-640x360.jpg"
     },
     {
       "login": "shydana",
@@ -30753,12 +30753,12 @@
       "sommet_30j": 16,
       "sommet": 16,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Dead by Daylight",
+      "titre": "FR/EN Cult of the Lamb and Dead by daylight night !",
+      "spectateurs": 7,
+      "debut": "2026-12-23T00:58:04Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shydana-640x360.jpg"
     },
     {
       "login": "shyva_qc",
@@ -31185,12 +31185,12 @@
       "sommet_30j": 2,
       "sommet": 5,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Rocket League",
+      "titre": "go le gc laaaa",
+      "spectateurs": 1,
+      "debut": "2026-12-23T02:57:33Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skybyx0-640x360.jpg"
     },
     {
       "login": "skydrix",
@@ -31441,12 +31441,12 @@
       "sommet_30j": 20,
       "sommet": 20,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Rocket League",
+      "titre": "DERNIER stream avant noel 2026-2027 - GC GRIND - !discord !socials !sponsors",
+      "spectateurs": 4,
+      "debut": "2026-12-23T01:41:39Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_smashhlive-640x360.jpg"
     },
     {
       "login": "smeargletavern",
@@ -31473,12 +31473,12 @@
       "sommet_30j": 5,
       "sommet": 5,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Dead by Daylight",
-      "titre": "ving fer un petit cc",
-      "spectateurs": 1,
-      "debut": "2026-12-22T22:01:42Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_smillybeee-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "smokeycommander",
@@ -31524,7 +31524,7 @@
       "en_direct": true,
       "jeu": "League of Legends",
       "titre": "⚜️Qc⚜️Est-ce qu'on commence sur une bonne lancé?",
-      "spectateurs": 12,
+      "spectateurs": 13,
       "debut": "2026-12-22T14:17:41Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snakepeaceguard-640x360.jpg"
     },
@@ -31681,12 +31681,12 @@
       "sommet_30j": 38,
       "sommet": 38,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Ultimate Marvel vs. Capcom 3",
+      "titre": "[QC/FR/EN] Un peu de GGST après MARDI MAHVEL ! MvC2 Speedruns, UMvC3, Marvel Tokon | !clip !discord !7tv !lurk",
+      "spectateurs": 15,
+      "debut": "2026-12-23T00:40:35Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_solbiguy-640x360.jpg"
     },
     {
       "login": "solobubble_",
@@ -31713,12 +31713,12 @@
       "sommet_30j": 7,
       "sommet": 7,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto VI",
+      "titre": "LIVE Grand Theft Auto VI Ép. 17 : Chapitre 3, jusqu’où ira notre ascension criminelle ?! FR/QC",
+      "spectateurs": 2,
+      "debut": "2026-12-23T02:46:55Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_solvarkgamingqc-640x360.jpg"
     },
     {
       "login": "solvsz",
@@ -31729,12 +31729,12 @@
       "sommet_30j": 8,
       "sommet": 13,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "World of Warcraft",
+      "titre": "Je chante et je jou Shaman lvl 48 wow Forever !",
+      "spectateurs": 1,
+      "debut": "2026-12-23T01:22:34Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_solvsz-640x360.jpg"
     },
     {
       "login": "songes_illustrations",
@@ -32097,12 +32097,12 @@
       "sommet_30j": 8,
       "sommet": 8,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Assassin's Creed Origins",
+      "titre": "DLC de Assassin's Creed Origins",
+      "spectateurs": 1,
+      "debut": "2026-12-23T01:49:50Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_spitfirefqc-640x360.jpg"
     },
     {
       "login": "spmqc418",
@@ -32193,12 +32193,12 @@
       "sommet_30j": 718,
       "sommet": 718,
       "abonnes": 15320,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto VI",
+      "titre": "🔴 [FR/ENG] 😱 QUOI? 🚨 MARDI CHEF BANDIT 💸 GTA 6 🌴 CHAPITRE 3 💀 |❗SUB ❗Discord ❗Socials",
+      "spectateurs": 260,
+      "debut": "2026-12-23T00:35:46Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_standingwaltz-640x360.jpg"
     },
     {
       "login": "stast4r",
@@ -32481,12 +32481,12 @@
       "sommet_30j": 21,
       "sommet": 21,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Overwatch",
+      "titre": "[FR-QC/ENG] Vod Review sur demande + 6v6 COMP",
+      "spectateurs": 2,
+      "debut": "2026-12-23T00:58:16Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stratagus-640x360.jpg"
     },
     {
       "login": "streamqc_",
@@ -32689,12 +32689,12 @@
       "sommet_30j": 0,
       "sommet": 74,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "No Man's Sky",
-      "titre": "🦊 FR | NO MAN'S SKY #5 | 🎥 Le voyage commence maintenant…🚀 L'UNIVERS N'A PAS DE LIMITES…",
-      "spectateurs": 5,
-      "debut": "2026-12-22T19:40:24Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sunnyfox_gaming-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "sunthephenix",
@@ -32913,12 +32913,12 @@
       "sommet_30j": 21,
       "sommet": 21,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Call of Duty: Modern Warfare 4",
+      "titre": "PC / GIRL MOOD VACANCE GROSSE SOIRÉE EN Search and Destroy? OUI ALLO",
+      "spectateurs": 3,
+      "debut": "2026-12-23T02:39:40Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sweet_carolynn-640x360.jpg"
     },
     {
       "login": "sweety_rest",
@@ -33041,12 +33041,12 @@
       "sommet_30j": 19,
       "sommet": 59,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "World of Warcraft",
+      "titre": "(FR/EN) ☠️ARE WE DEAD CHAT ☠️ HYJAL'S NIGHT ☠️ !DEATH1 // !DEATH2 ☠️",
+      "spectateurs": 15,
+      "debut": "2026-12-23T00:31:15Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tablxtte-640x360.jpg"
     },
     {
       "login": "tabouretbg",
@@ -33217,12 +33217,12 @@
       "sommet_30j": 129,
       "sommet": 914,
       "abonnes": 2330,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Art",
+      "titre": "🎄 J'AI UNE SURPRISE ! 🎄 Art stream 🎄 | !thé | !Merch",
+      "spectateurs": 52,
+      "debut": "2026-12-22T23:32:07Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_teaklowee-640x360.jpg"
     },
     {
       "login": "teamaxerialqc",
@@ -33268,8 +33268,8 @@
       "en_direct": true,
       "jeu": "Just Chatting",
       "titre": "……",
-      "spectateurs": 5,
-      "debut": "2026-12-22T22:30:43Z",
+      "spectateurs": 3,
+      "debut": "2026-12-23T02:48:32Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_teeyalityshow-640x360.jpg"
     },
     {
@@ -33377,12 +33377,12 @@
       "sommet_30j": 4,
       "sommet": 10,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "The Witcher 3: Wild Hunt Remastered",
-      "titre": "QC/FR du witcher +valo?",
-      "spectateurs": 2,
-      "debut": "2026-12-22T21:40:38Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tescaribou-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "thanamir235",
@@ -33649,12 +33649,12 @@
       "sommet_30j": 21,
       "sommet": 29,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Pokémon Champions",
+      "titre": "🔴[FR/ENG] Soirée random,on est sur du pokérogue pour commencé la soirée, Bienvenue !",
+      "spectateurs": 7,
+      "debut": "2026-12-23T01:49:51Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thee_marmotte-640x360.jpg"
     },
     {
       "login": "thefenyxlair",
@@ -33713,12 +33713,12 @@
       "sommet_30j": 25,
       "sommet": 38,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Rocket League",
+      "titre": "!!! Wassup !!! Tout Doux Gang !!! GentleSquad !!! vien tchill !!!",
+      "spectateurs": 6,
+      "debut": "2026-12-23T01:23:59Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thegentlegiant66-640x360.jpg"
     },
     {
       "login": "thegirlonfire_na",
@@ -33745,12 +33745,12 @@
       "sommet_30j": 3,
       "sommet": 4,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Grand Theft Auto VI",
-      "titre": "Deux colocs, une manette : GTA 6 jusqu'au platine | jour 3 | !discord",
-      "spectateurs": 1,
-      "debut": "2026-12-22T19:29:57Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thegoddessqc-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "theguysqc",
@@ -33857,12 +33857,12 @@
       "sommet_30j": 73,
       "sommet": 86,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Retro",
+      "titre": "Un retour en stream après ma fête y a deux jours !! En direct de ma salle de gaming !!|| !aide !discord",
+      "spectateurs": 7,
+      "debut": "2026-12-23T02:45:24Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thelovenityjade-640x360.jpg"
     },
     {
       "login": "thenightluigi",
@@ -34242,9 +34242,9 @@
       "sommet": 12,
       "abonnes": null,
       "en_direct": true,
-      "jeu": "Baldur's Gate 3",
-      "titre": "Le stream de la souffrance (De noël) | QC-FR !SDLS !Yt !discord | Baldur's gate 3 avec @okaliss_",
-      "spectateurs": 3,
+      "jeu": "XCOM 2",
+      "titre": "Le stream de la souffrance (De noël) | QC-FR !SDLS !Yt !discord | XCom 2",
+      "spectateurs": 4,
       "debut": "2026-12-22T16:58:22Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ti_pierre020-640x360.jpg"
     },
@@ -34625,12 +34625,12 @@
       "sommet_30j": 4,
       "sommet": 4,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "STAGE TOUR",
+      "titre": "STAGE TOUR",
+      "spectateurs": 0,
+      "debut": "2026-12-23T03:31:04Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tonyterribleqc-640x360.jpg"
     },
     {
       "login": "toomuchx25",
@@ -34724,7 +34724,7 @@
       "en_direct": true,
       "jeu": "IRL",
       "titre": "SUBATHON JOUR 4🎄🎁JE DÉCOUVRE NOËL🎄🎁 MAISON DE PAIN D'ÉPICE AVEC @malyxiadak @romanistible !wishlist !instagram !do",
-      "spectateurs": 24,
+      "spectateurs": 23,
       "debut": "2026-12-22T04:00:49Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_totallyyas-640x360.jpg"
     },
@@ -34769,12 +34769,12 @@
       "sommet_30j": 292,
       "sommet": 308,
       "abonnes": 4341,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Talk Shows & Podcasts",
+      "titre": "DEPECHE MODE — LE GRAND CLASSEMENT || 20h Alex et Denis un autre spécial Depeche Mode! || 22h Tour of the Universe: Barcelona",
+      "spectateurs": 77,
+      "debut": "2026-12-23T00:00:48Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_touskitv-640x360.jpg"
     },
     {
       "login": "toxicblueqc",
@@ -34801,12 +34801,12 @@
       "sommet_30j": 14,
       "sommet": 24,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Fortnite",
-      "titre": "🔴 ITACHI x HINATA 🔥 FORTNITE AVEC TR4PW1FE 🚨 PARTENAIRE BLACKLISTQC.COM",
-      "spectateurs": 5,
-      "debut": "2026-12-22T22:16:33Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tr4pstarstream-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "trapcityroleplay",
@@ -34851,8 +34851,8 @@
       "abonnes": null,
       "en_direct": true,
       "jeu": "World of Warcraft",
-      "titre": "🧿[QC/FR/EN]🧿ironfoe acquired and replaced🧿",
-      "spectateurs": 4,
+      "titre": "🧿[QC/FR/EN]🧿20m raid Hyjal time🧿",
+      "spectateurs": 1,
       "debut": "2026-12-22T18:02:48Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_trickymaster-640x360.jpg"
     },
@@ -35266,9 +35266,9 @@
       "sommet": 815,
       "abonnes": 80288,
       "en_direct": true,
-      "jeu": "Call of Duty: Warzone",
-      "titre": "(QC/FR)🔥 🔴(18+) 🔫Call Avec les chums 🔫🔥 Objectif 500 subs 🎉🎊 !discord !dons !",
-      "spectateurs": 45,
+      "jeu": "Grand Theft Auto V",
+      "titre": "(QC/FR)🔥 🔴(18+) 🔫GTA RP Server Gotham Roleplay 🔫🔥 Objectif 500 subs 🎉🎊 !discord !dons !",
+      "spectateurs": 113,
       "debut": "2026-12-22T22:26:08Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_twinzzz_qc-640x360.jpg"
     },
@@ -35377,12 +35377,12 @@
       "sommet_30j": 4,
       "sommet": 11,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto III",
+      "titre": "[FR/EN/QC] Video Gaminn | @UnderneathReality |",
+      "spectateurs": 1,
+      "debut": "2026-12-23T03:00:49Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_underneathreality-640x360.jpg"
     },
     {
       "login": "unicorn_caryne",
@@ -35489,12 +35489,12 @@
       "sommet_30j": 112,
       "sommet": 159,
       "abonnes": 13785,
-      "en_direct": true,
-      "jeu": "Grand Theft Auto VI",
-      "titre": "❄️I HAVE❄️THE❄️BEST❄️COMMUNITY❄️35% OFF SUBS❄️!REMI❄️POKEMON❄️DAY 21-22❄️ [ENG/FR] |❕Discord❕Remi❕Socials❕Sub❕Tip❕Wishlist",
-      "spectateurs": 53,
-      "debut": "2026-12-22T18:09:04Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_urfiee-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "urgentpigeon",
@@ -35649,12 +35649,12 @@
       "sommet_30j": 70,
       "sommet": 119,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Gunfire Reborn",
-      "titre": "[🔞/Qc/Fr/ On PEWPEW sur la nouvelle Maj de GUNFIRE REBORN avec les zamis!! + On poursuit l'aventure IT TAKES TWO avec Will #TENF #Teamvalth",
-      "spectateurs": 35,
-      "debut": "2026-12-22T20:50:28Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vanessa_assistanimal-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "vannee_gaming",
@@ -35873,12 +35873,12 @@
       "sommet_30j": 102,
       "sommet": 102,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Grand Theft Auto V",
+      "titre": "Rhylli la tanante :) - Verscity Roleplay",
+      "spectateurs": 20,
+      "debut": "2026-12-22T23:45:16Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vickiethebee-640x360.jpg"
     },
     {
       "login": "viclali",
@@ -36145,12 +36145,12 @@
       "sommet_30j": 76,
       "sommet": 111,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Just Chatting",
-      "titre": "Stream REACT CHILL avec PIICTURE! ✨️",
-      "spectateurs": 15,
-      "debut": "2026-12-22T19:38:40Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_voltart1999-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "vortex7r",
@@ -36385,12 +36385,12 @@
       "sommet_30j": 6,
       "sommet": 12,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "VALORANT",
+      "titre": "(QC - FR) DUO Q AVEC LA MOMMY 🫦🤤🥵💦",
+      "spectateurs": 2,
+      "debut": "2026-12-23T01:42:20Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_walaxyt-640x360.jpg"
     },
     {
       "login": "wanpexz",
@@ -36516,7 +36516,7 @@
       "en_direct": true,
       "jeu": "Saints Row: The Third Remastered",
       "titre": "💀 GRAND THEFT AUTO FROM TEMU",
-      "spectateurs": 0,
+      "spectateurs": 1,
       "debut": "2026-12-22T22:39:25Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_weburnit-640x360.jpg"
     },
@@ -36545,12 +36545,12 @@
       "sommet_30j": 27,
       "sommet": 27,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Fortnite",
+      "titre": "🟢 Weedman débarque sur Fortnite | Du skill ou de la chance? 😂",
+      "spectateurs": 5,
+      "debut": "2026-12-22T23:58:31Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_weedman420qc_arcade_games-640x360.jpg"
     },
     {
       "login": "weedmen55",
@@ -36593,12 +36593,12 @@
       "sommet_30j": 64,
       "sommet": 73,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Just Chatting",
+      "titre": "🌲Ça ressemble à ça 🧑‍🎄 colo/café ❄️ Des Flocons SVP 😸 Joyeuses Fêtes 😸(18+)🔞",
+      "spectateurs": 33,
+      "debut": "2026-12-23T00:24:14Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_weirduncle911-640x360.jpg"
     },
     {
       "login": "welodid",
@@ -36962,9 +36962,9 @@
       "sommet": 17,
       "abonnes": null,
       "en_direct": true,
-      "jeu": "League of Legends",
+      "jeu": "Rainbow Six Siege",
       "titre": "on recommencer les stream ti peu par ti peu QC/FR",
-      "spectateurs": 5,
+      "spectateurs": 7,
       "debut": "2026-12-22T17:24:31Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wisab-640x360.jpg"
     },
@@ -37041,12 +37041,12 @@
       "sommet_30j": 11,
       "sommet": 30,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "PUBG: BATTLEGROUNDS",
-      "titre": "ici on se tire sur les cheveux !",
-      "spectateurs": 10,
-      "debut": "2026-12-22T21:51:29Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wo_0fy-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "wolfblackqc",
@@ -37105,12 +37105,12 @@
       "sommet_30j": 4,
       "sommet": 40,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Diablo IV",
+      "titre": "LETS PLAY !",
+      "spectateurs": 3,
+      "debut": "2026-12-23T02:46:21Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wombatwarlord-640x360.jpg"
     },
     {
       "login": "woobacktno",
@@ -37201,12 +37201,12 @@
       "sommet_30j": 30,
       "sommet": 30,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "ARK: Survival Ascended",
-      "titre": "J-9//CLIP TIKTOK// GO 😉PVE😉😉🎉commandes !",
-      "spectateurs": 16,
-      "debut": "2026-12-22T15:19:42Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_x4nderland-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "xaavvvvvv",
@@ -37604,7 +37604,7 @@
       "en_direct": true,
       "jeu": "Grand Theft Auto VI",
       "titre": "(FR QC) En mode Relax !! Venez regarder et discuter on est la pour s'amuser !!!",
-      "spectateurs": 1,
+      "spectateurs": 3,
       "debut": "2026-12-22T23:15:33Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xpaspaulx-640x360.jpg"
     },
@@ -37665,12 +37665,12 @@
       "sommet_30j": 32,
       "sommet": 42,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Jurassic World Evolution 3",
+      "titre": "QC - FR - 🔞 | 🦖🔥 Création de notre parc de dinosaures! 🏝️🦕Follow | Sub | !Discord | !Lurk",
+      "spectateurs": 10,
+      "debut": "2026-12-23T00:53:47Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xsparteqc-640x360.jpg"
     },
     {
       "login": "xsunbox",
@@ -37793,12 +37793,12 @@
       "sommet_30j": 8,
       "sommet": 8,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Fortnite",
+      "titre": "[PC] [QC//FR] GO! GO!À L' AVENTURE!!!",
+      "spectateurs": 1,
+      "debut": "2026-12-23T02:35:04Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xx_saya_fox_xx-640x360.jpg"
     },
     {
       "login": "xxamericansucxx",
@@ -37828,7 +37828,7 @@
       "en_direct": true,
       "jeu": "Grand Theft Auto V",
       "titre": "❅ PUBG 4 Life GTAV/CS !",
-      "spectateurs": 1,
+      "spectateurs": 2,
       "debut": "2026-12-22T20:36:18Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xxmaxxqc-640x360.jpg"
     },
@@ -38017,12 +38017,12 @@
       "sommet_30j": 4,
       "sommet": 7,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Resident Evil Village",
+      "titre": "ont continue ce jeux part 3",
+      "spectateurs": 0,
+      "debut": "2026-12-23T03:00:36Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yannmartin21-640x360.jpg"
     },
     {
       "login": "yanouquebec",
@@ -38116,7 +38116,7 @@
       "en_direct": true,
       "jeu": "Just Chatting",
       "titre": "[live 24h] petite pause de jeu vidéo gaming",
-      "spectateurs": 6,
+      "spectateurs": 3,
       "debut": "2026-12-22T11:30:15Z",
       "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ycatsu-640x360.jpg"
     },
@@ -38145,12 +38145,12 @@
       "sommet_30j": 92,
       "sommet": 188,
       "abonnes": 2946,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Dead by Daylight",
+      "titre": "Petite soirée en solo je grind des BP pendant le x3! Viens en apprendre! !donate !noreset !love !sfx !social #dbd #roguesociety #autisme",
+      "spectateurs": 24,
+      "debut": "2026-12-23T01:13:33Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ygamefort-640x360.jpg"
     },
     {
       "login": "ygroy",
@@ -38177,12 +38177,12 @@
       "sommet_30j": 15,
       "sommet": 32,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "ROBLOX",
-      "titre": "Stream Noël !!!",
-      "spectateurs": 1,
-      "debut": "2026-12-22T21:34:55Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yin_angel_x-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "yiou___",
@@ -38385,12 +38385,12 @@
       "sommet_30j": 5,
       "sommet": 11,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "Grand Theft Auto VI",
-      "titre": "Deux colocs, une manette : GTA 6 jusqu'au platine | jour 3 | !discord",
-      "spectateurs": 2,
-      "debut": "2026-12-22T19:21:23Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yukomifps-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "yuuxy_oufti",
@@ -38721,12 +38721,12 @@
       "sommet_30j": 18,
       "sommet": 79,
       "abonnes": null,
-      "en_direct": true,
-      "jeu": "SMITE 2",
-      "titre": "🔴 Deity Solo Pov Rank ! Je donne des conseilles + Casual avec vous :D ! D'autre jeux ! (Venez parler) - @Zekr40ui 🔴",
-      "spectateurs": 9,
-      "debut": "2026-12-22T21:50:22Z",
-      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zekr40ui-640x360.jpg"
+      "en_direct": false,
+      "jeu": null,
+      "titre": null,
+      "spectateurs": null,
+      "debut": null,
+      "miniature": null
     },
     {
       "login": "zelda_amk",
@@ -38769,12 +38769,12 @@
       "sommet_30j": 22,
       "sommet": 30,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "007 First Light",
+      "titre": "🔥🟦Chillaxing🟦🔥 the name's Bond... James Bond",
+      "spectateurs": 1,
+      "debut": "2026-12-23T03:22:53Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zergonite-640x360.jpg"
     },
     {
       "login": "zergonn",
@@ -38801,12 +38801,12 @@
       "sommet_30j": 6,
       "sommet": 6,
       "abonnes": null,
-      "en_direct": false,
-      "jeu": null,
-      "titre": null,
-      "spectateurs": null,
-      "debut": null,
-      "miniature": null
+      "en_direct": true,
+      "jeu": "Starship Troopers: Extermination",
+      "titre": "La mort venue d'en haut Mission tuez-les tous 307 429/1000 000",
+      "spectateurs": 2,
+      "debut": "2026-12-23T00:06:57Z",
+      "miniature": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zerrtt8608-640x360.jpg"
     },
     {
       "login": "zert12zr",
